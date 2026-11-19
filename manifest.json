@@ -7,5 +7,15 @@
   "nuggets": "1.81.2",
   "apphelp": "1.50.41",
   "coachteasers": "1.3.3",
-  "narration": "1.2.1"
+  "narration": "1.2.1",
+  "commit": "9d76e3ce90297854b40a3bb4c11b93d0e50f5455",
+  "sha256.exercises": "ea820dd49e4cc587bfedcf130a15149014785bb457602e52d548eed95ccc557f",
+  "sha256.hiitexercises": "ccbf35265324aa98d508c43a49de02467527d606c334b02646ae05bb0563965f",
+  "sha256.theme": "b9794fe2e12254aca063cf3a108fbc18d288b1005babee4f6dce2204baabd1c2",
+  "sha256.supplements": "737078e974ea4d28daaab8fed688560f5a9c16b91157760563768d7ebdeae9e9",
+  "sha256.copy": "0e65a2d01e9528b876936652cecd273cb824cda9d6f75fb4e36f5c6e2316d565",
+  "sha256.apphelp": "e50d44371f4e15e481f4d69491ff99c244ba673e18983e00f5272a8770ff71a6",
+  "sha256.nuggets": "48b24a972f2f51c6bb3eb01bb2cb553e44d5a7bf5abef03813038de45ce9ddc2",
+  "sha256.coachteasers": "fbc67b641417bac4bb98e9e3a6b7c0fc5af9bffc471d9faddfa4fa52226578fa",
+  "sha256.narration": "c0390a8fd346bec2d24782acaa81515600ea1f25ee3dd2517e2971357674fc25"
 }
