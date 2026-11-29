@@ -1,5 +1,5 @@
 {
-  "version": "1.81.2",
+  "version": "1.81.2.1",
   "nuggets": [
     {
       "id": "nug_354",
@@ -386,8 +386,8 @@
       "category": "app-tip",
       "audience": "all",
       "icon": "icloud.fill",
-      "title": "Your data, safe across your devices",
-      "body": "iCloud backup is on by default, so your profile, Tracker totals, saved foods, meal plans and schedule already sync privately across your devices, and you can turn it off any time. Your weigh-ins and lifting history need the separate 'Back up training data to iCloud' switch (on by default), and your health & safety details the separate 'Back up health & safety details' switch (off by default). Strathlon keeps your cycle dates, flow and history on your phone, outside these backups.",
+      "title": "Your data, safe in your own iCloud",
+      "body": "iCloud backup is on by default, so your profile, Tracker totals, saved foods, meal plans and schedule are already safe in your own private iCloud and ready to come back on a new iPhone, and you can turn it off any time. Your weigh-ins and lifting history need the separate 'Back up training data to iCloud' switch (on by default), and your health & safety details the separate 'Back up health & safety details' switch (off by default). Strathlon keeps your cycle dates, flow and history on your phone, outside these backups.",
       "learnMoreURL": "https://strathlon.com/privacy",
       "stage": "usage-premium"
     },
