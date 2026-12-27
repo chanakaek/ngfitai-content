@@ -1,5 +1,5 @@
 {
-  "version": "1.81.2.1",
+  "version": "1.81.12",
   "nuggets": [
     {
       "id": "nug_354",
@@ -163,7 +163,7 @@
       "audience": "all",
       "icon": "bolt.fill",
       "title": "Fuel the day you're training for",
-      "body": "Hard training and match days run mostly on carbohydrate, so they need more fuel than easy days. The short guide covers the science, what gets in the way, and how to use the app around your fixtures.",
+      "body": "Hard training and match days run mostly on carbohydrate, so they need more fuel than easy days. The short guide covers the science, what gets in the way, and how to use the app for your sport.",
       "learnMoreURL": "https://strathlon.com/guide-goal-sports-performance#science",
       "stage": "usage-core",
       "goals": [
@@ -319,7 +319,7 @@
       "audience": "all",
       "icon": "hand.wave.fill",
       "title": "New here? Start with your first week",
-      "body": "Take the 30-second tour of the nine tabs (Plan, Nutrition, Tracker, AI Coach, Progress, Photos, Settings, Feedback and Roadmap) and see how your week fits together. The bar scrolls sideways, so swipe along it to reach the last few.",
+      "body": "Take the quick tour of the nine tabs (Plan, Nutrition, Tracker, AI Coach, Progress, Photos, Settings, Feedback and Roadmap) and see how your week fits together. The bar scrolls sideways, so swipe along it to reach the last few.",
       "learnMoreURL": "https://strathlon.com/userguide#getting-started",
       "stage": "usage-core"
     },
@@ -387,7 +387,7 @@
       "audience": "all",
       "icon": "icloud.fill",
       "title": "Your data, safe in your own iCloud",
-      "body": "iCloud backup is on by default, so your profile, Tracker totals, saved foods, meal plans and schedule are already safe in your own private iCloud and ready to come back on a new iPhone, and you can turn it off any time. Your weigh-ins and lifting history need the separate 'Back up training data to iCloud' switch (on by default), and your health & safety details the separate 'Back up health & safety details' switch (off by default). Strathlon keeps your cycle dates, flow and history on your phone, outside these backups.",
+      "body": "iCloud backup is on by default, so your profile, Tracker totals, saved foods, meal plans, schedule, app settings, rep targets, coach memory and profile photo are copied privately to your own iCloud and come back when you restore, and you can turn it off any time. Your weigh-ins, lifting history and workout records use the separate 'Back up training data to iCloud' switch (on by default), and your Health & Safety details the separate 'Back up Health & Safety details' switch (off by default). Strathlon keeps your cycle dates, flow and history on your phone, outside these backups.",
       "learnMoreURL": "https://strathlon.com/privacy",
       "stage": "usage-premium"
     },
@@ -538,7 +538,7 @@
       "audience": "all",
       "icon": "party.popper.fill",
       "title": "Celebrations when you hit a milestone",
-      "body": "Cross a real milestone (a quarter, half, a fresh kilo, a new best bodyweight, your goal weight, or a full session at a heavier weight on one of your lifts) and Strathlon throws a brief confetti celebration. Positive-only: wrong-way moves stay silent. Toggle in Notifications & Tips.",
+      "body": "Finish a gym workout, take a lift up, unlock a phase, cross a weight milestone, reach your goal or train week after week, and Strathlon marks it with a medal, one big figure and a short list of proof. Each one has a Share button for a picture of the moment. If you have saved your date of birth, the same switch also sends a Happy birthday notification at 9am on the day. Turn it on or off in Notifications & Tips.",
       "stage": "usage-core"
     },
     {
@@ -557,7 +557,7 @@
       "audience": "all",
       "icon": "checkmark.circle",
       "title": "Trained away from the app? Log it in a tap",
-      "body": "Did your session without the in-app timers, or away from your phone entirely? Tap \"Mark this session done\" on your plan so it counts toward your phase progression, not your streaks, charts or analytics. You can mark earlier days too. And if you have an Apple Watch, your strength workouts are picked up automatically.",
+      "body": "Did your session without the in-app timers, or away from your phone entirely? Tap \"Mark this session done\" on your plan so it counts toward your phase progression, not your streaks, charts or analytics. You can mark today or an earlier day. And if you have an Apple Watch, your strength workouts are picked up automatically.",
       "stage": "usage-core"
     },
     {
@@ -662,7 +662,8 @@
       "title": "What your subscription unlocks",
       "body": "Your plan, timers, targets, the Tracker and Apple Health sync are built in. The subscription adds the AI coach (chat, meal plans, photo food logging and your written weekly review, with 200 coach credits a month), supplement guidance and the shopping list.",
       "learnMoreURL": "https://strathlon.com/blog-ai-coach",
-      "stage": "usage-premium"
+      "stage": "usage-premium",
+      "bodyTemplate": "Your plan, timers, targets, the Tracker and Apple Health sync are built in. The subscription adds the AI coach (chat, meal plans, photo food logging and your written weekly review, with {monthlyCredits} coach credits a month), supplement guidance and the shopping list."
     },
     {
       "id": "nug_134",
@@ -710,7 +711,7 @@
       "audience": "all",
       "icon": "stopwatch",
       "title": "Don't rest too long between sets",
-      "body": "Strathlon learns from your rest between sets. If you wear an Apple Watch it tracks how fast your heart rate drops between sets, a faster drop over time signals improving fitness, and flags when you've rested so long your heart rate fully recovered and the set's gone cold. See the Rest discipline tile on your Progress tab.",
+      "body": "Strathlon learns from your rest between sets. If you wear an Apple Watch it tracks how fast your heart rate drops between sets, a faster drop over time signals improving fitness, and flags when you've rested so long your heart rate fully recovered and the set's gone cold. See the Rest adherence tile on your Progress tab.",
       "learnMoreURL": "https://strathlon.com/userguide#rest-recovery",
       "stage": "usage-core"
     },
@@ -740,7 +741,7 @@
       "audience": "all",
       "icon": "icloud.fill",
       "title": "Your tracker backs up to iCloud",
-      "body": "Strathlon quietly mirrors your profile, your daily Tracker totals, saved foods, meal plans, schedule and holiday breaks to your private iCloud, so they survive a reinstall or a new phone, no account needed. It carries each day's calories and macros rather than the individual food items, so a restore brings your numbers back, not the list of meals behind them. On a fresh install a Welcome back screen offers to restore everything (or start fresh). Prefer to keep it local? Turn it off in Settings → App settings → Privacy & your data, where you can also export a full copy any time.",
+      "body": "Strathlon quietly copies your profile, daily Tracker totals, the food entries of the last 30 days, saved foods, Quick Add, meal plans, schedule and holiday breaks to your private iCloud, along with your app settings, rep targets, coach memory and profile photo, so they come back after a reinstall or on a new phone, and your iCloud sign-in is all you need. On a fresh install a Welcome back screen offers to restore everything or start fresh. To keep it local, turn off iCloud backup in Settings, App settings, Privacy & your data, where you can also export a full copy any time.",
       "learnMoreURL": "https://strathlon.com/privacy",
       "stage": "usage-premium"
     },
@@ -758,8 +759,8 @@
       "category": "app-tip",
       "audience": "all",
       "icon": "heart.text.square.fill",
-      "title": "Health & safety: tell us what keeps your plan safe",
-      "body": "There's a private Health & safety step in onboarding (and under Settings → Health & safety). Note any ongoing health conditions or medications, or, if it applies, that you're pregnant or breastfeeding. If you're pregnant or breastfeeding, Strathlon stops setting your sessions: your Plan tab shows published activity guidance from UK health bodies and Sports Medicine Australia for that period instead, with its sources behind the (i) on the card. For eating guidance, your midwife, GP or health visitor comes first. So Strathlon shows no calorie target for that period. Your meals, weight and activity all keep logging as normal, and your eaten vs burned figures still show as your own data. These details live on your device and, once you allow sharing with your AI coach, go with every message, so its advice is safe for you. A coach that doesn't know about a pregnancy or a heart medication can give advice that isn't. They are kept out of your iCloud backup unless you switch on 'Back up health & safety details'. See Settings → App settings → Privacy & your data → 'What your AI coach can see'. This is general information, not medical advice.",
+      "title": "Health & Safety: tell us what keeps your plan safe",
+      "body": "There's a private Health & Safety step in onboarding (and under Settings → Health & Safety). Note any ongoing health conditions or medications, or, if it applies, that you're pregnant or breastfeeding. If you're pregnant or breastfeeding, Strathlon stops setting your sessions: your Plan tab shows published activity guidance from UK health bodies and Sports Medicine Australia for that period instead, with its sources behind the (i) on the card. For eating guidance, your midwife, GP or health visitor comes first. So Strathlon shows no calorie target for that period. Your meals, weight and activity all keep logging as normal, and your eaten vs burned figures still show as your own data. These details live on your device and, once you allow sharing with your AI coach, go with every message, so its advice is safe for you. A coach that doesn't know about a pregnancy or a heart medication can give advice that isn't. They are kept out of your iCloud backup unless you switch on 'Back up Health & Safety details'. See Settings → App settings → Privacy & your data → 'What your AI coach can see'. This is general information, not medical advice.",
       "stage": "usage-core"
     },
     {
@@ -768,7 +769,7 @@
       "audience": "all",
       "icon": "checklist",
       "title": "A quick fitness-readiness check",
-      "body": "Onboarding includes a short, optional set of yes/no readiness questions, the kind a personal trainer asks before you start (heart conditions, chest pain, dizziness, and so on). If any answer stands out, Strathlon recommends getting medical clearance from your doctor before you begin or push harder. It's a readiness check, not medical advice. Your coach is told only that something was flagged, so it can keep its advice conservative; your answers stay in your profile. You can retake it any time in Settings → Health & safety.",
+      "body": "Onboarding includes a short, optional set of yes/no readiness questions, the kind a personal trainer asks before you start (heart conditions, chest pain, dizziness, and so on). If any answer stands out, Strathlon recommends getting medical clearance from your doctor before you begin or push harder. It's a readiness check, not medical advice. Your coach is told only that something was flagged, so it can keep its advice conservative; your answers stay in your profile. You can retake it any time in Settings → Health & Safety.",
       "stage": "usage-core"
     },
     {
@@ -834,7 +835,7 @@
       "audience": "all",
       "icon": "lock.shield.fill",
       "title": "You decide what the AI Coach sees",
-      "body": "Your AI coach is powered by Claude, an AI made by Anthropic, and sharing your personal data with it starts when you allow it: Strathlon asks first, during setup and before you first use the coach, and you can change it any time with the switch 'Share my data with the AI coach (powered by Anthropic's AI)' in Settings → App settings → Privacy & your data. Strathlon also asks during setup whether to share your Apple Health figures with the AI Coach for more tailored advice, and you can change your answer any time in Settings → App settings → Privacy & your data. It's one switch for the Apple Health figures your coach reads, and the figures worked out from them, your weight and weight history, BMI and body composition, calorie burn, heart rate, heart-rate variability and recovery, blood pressure, respiratory rate, blood oxygen, wrist temperature, body temperature when you log a fever, cardio fitness, steps, walking and running distance, exercise minutes, Activity rings, flights climbed, mindful minutes, your workouts and activities, sleep, the food calories other apps save to Apple Health and your readiness score, and, if you told us you're on hormone therapy, that too. It applies wherever you ask: the chat, your Progress tiles, your reviews and the gap on your weight chart. It's off by default, turn it on for sharper coaching, and switch it back off whenever you like. Once you've allowed sharing, some things go to your coach with every message whichever way the health switch is set, because a coach needs them to coach you: your name, age and biological sex, your goals and targets, your plan and the food you log, and the health & safety details you entered yourself, allergies, pregnancy or breastfeeding, conditions, medications and injuries, so its advice is safe for you. Your cycle has its own switch, in Settings → Cycle-aware insights. See Privacy & your data → 'What your AI coach can see' for the full list.",
+      "body": "Your AI coach is powered by Claude, an AI made by Anthropic, and sharing your personal data with it starts when you allow it: Strathlon asks first, during setup and before you first use the coach, and you can change it any time with the switch 'Share my data with the AI coach (powered by Anthropic's AI)' in Settings → App settings → Privacy & your data. Strathlon also asks during setup whether to share your Apple Health figures with the AI Coach for more tailored advice, and you can change your answer any time in Settings → App settings → Privacy & your data. It's one switch for the Apple Health figures your coach reads, and the figures worked out from them, your weight and weight history, BMI and body composition, calorie burn, heart rate, heart-rate variability and recovery, blood pressure, respiratory rate, blood oxygen, wrist temperature, body temperature when you log a fever, cardio fitness, steps, walking and running distance, exercise minutes, Activity rings, flights climbed, mindful minutes, your workouts and activities, sleep, the food calories other apps save to Apple Health and your readiness score, and, if you told us you're on hormone therapy, that too. It applies wherever you ask: the chat, your Progress tiles, your reviews and the gap on your weight chart. It's off by default, turn it on for sharper coaching, and switch it back off whenever you like. Once you've allowed sharing, some things go to your coach with every message whichever way the health switch is set, because a coach needs them to coach you: your name, age and biological sex, your goals and targets, your plan and the food you log, and the Health & Safety details you entered yourself, allergies, pregnancy or breastfeeding, conditions, medications and injuries, so its advice is safe for you. Your cycle has its own switch, in Settings → Cycle-aware insights. See Privacy & your data → 'What your AI coach can see' for the full list.",
       "stage": "usage-core"
     },
     {
@@ -1025,7 +1026,7 @@
       "audience": "all",
       "icon": "ruler",
       "title": "Add distance to your runs and walks",
-      "body": "When you log a run or walk in 'Add activity', add the distance in km. It drives the calorie estimate directly, so the burn matches how far you actually went, not just how long. It's optional: leave it blank and we use the duration estimate. Cycling and swimming log distance as a stat, with the estimate still based on duration.",
+      "body": "When you log a run or walk in 'Add activity', add the distance in your unit setting (km or miles; swimming in metres or yards). It drives the calorie estimate directly, so the burn matches how far you actually went, not just how long. It's optional: leave it blank and we use the duration estimate. Cycling and swimming log distance as a stat, with the estimate still based on duration.",
       "stage": "usage-core"
     },
     {
@@ -1159,11 +1160,11 @@
       "audience": "all",
       "icon": "tortoise.fill",
       "title": "Patience is a fat-loss skill",
-      "body": "Healthy fat loss runs about 0.5–1% of body weight a week. Faster looks great on the scale but is mostly water and muscle, and it comes straight back. Slow is what keeps the result.",
+      "body": "A pace often recommended for fat loss is about 0.5 to 1% of body weight a week, and Strathlon never paces you faster than about 0.65%. Faster looks great on the scale, but more of it is water and muscle, and it tends to come back. Slow is what keeps the result.",
       "goals": [
         "deficit"
       ],
-      "learnMoreURL": "https://strathlon.com/guide-fat-loss-fundamentals#rate-of-loss",
+      "learnMoreURL": "https://strathlon.com/guide-goal-fat-loss#science",
       "stage": "knowledge"
     },
     {
@@ -1195,7 +1196,7 @@
       "audience": "all",
       "icon": "leaf.fill",
       "title": "Fibre is the underrated nutrient",
-      "body": "25–30g of fibre a day steadies blood sugar, feeds gut bacteria and keeps you full for ages. Most people miss it, load up on veg, beans, oats and fruit.",
+      "body": "25 to 30g of fibre a day steadies blood sugar, feeds gut bacteria and keeps you full for ages. Most people miss it, load up on veg, beans, oats and fruit.",
       "learnMoreURL": "https://strathlon.com/guide-eating-for-results#fibre",
       "stage": "knowledge"
     },
@@ -1324,7 +1325,7 @@
       "audience": "all",
       "icon": "timer",
       "title": "Rest longer for heavy lifts",
-      "body": "On heavy compound work, 2–3 minutes between sets lets you actually move the load that drives strength. Rushing rest turns a strength set into mediocre cardio.",
+      "body": "On heavy compound work, 2 to 3 minutes between sets lets you actually move the load that drives strength. Rushing rest turns a strength set into mediocre cardio.",
       "learnMoreURL": "https://strathlon.com/stats-rest-between-sets",
       "stage": "knowledge"
     },
@@ -1334,7 +1335,7 @@
       "audience": "all",
       "icon": "gauge.with.dots.needle.67percent",
       "title": "Leave a rep or two in reserve",
-      "body": "Most sets work best stopped 1–2 reps shy of failure. You keep the quality stimulus while staying fresh enough to hit your next sets and recover for tomorrow.",
+      "body": "Most sets work best stopped 1 to 2 reps shy of failure. You keep the quality stimulus while staying fresh enough to hit your next sets and recover for tomorrow.",
       "learnMoreURL": "https://strathlon.com/guide-build-muscle-basics#effort-rir",
       "stage": "knowledge"
     },
@@ -1374,7 +1375,7 @@
       "audience": "all",
       "icon": "chart.bar.fill",
       "title": "Volume drives growth, to a point",
-      "body": "Roughly 10–20 hard sets per muscle per week builds muscle for most people. More isn't automatically better; past your recovery, extra sets just add fatigue.",
+      "body": "Roughly 10 to 20 hard sets per muscle per week builds muscle for most people. More isn't automatically better; past your recovery, extra sets just add fatigue.",
       "learnMoreURL": "https://strathlon.com/guide-build-muscle-basics#volume",
       "stage": "knowledge"
     },
@@ -2229,7 +2230,7 @@
       "audience": "all",
       "icon": "scalemass.fill",
       "title": "Bulking and the scale won't budge? Eat a little more",
-      "body": "On a build, a scale that's flat for two or three weeks usually means you're not actually in a surplus, not that you should train harder. Add roughly 100–200 kcal a day, mostly carbs and protein, and give it another fortnight. Nudge, don't leap: a small bump grows muscle, a big one just adds fat.",
+      "body": "On a build, a scale that's flat for two or three weeks usually means you're not actually in a surplus, not that you should train harder. Add roughly 100 to 200 kcal a day, mostly carbs and protein, and give it another fortnight. Nudge, don't leap: a small bump grows muscle, a big one just adds fat.",
       "goals": [
         "surplus"
       ]
@@ -2240,7 +2241,7 @@
       "audience": "all",
       "icon": "figure.strengthtraining.traditional",
       "title": "Building? Rest long and add load",
-      "body": "When your goal is size and strength, the short-rest, heart-rate-up style is the wrong tool. On your main lifts, take 2–3 minutes between sets so you can move real weight and add to it over time. That progressive load is the stimulus that builds muscle. Save the density and short rests for when you're cutting.",
+      "body": "When your goal is size and strength, the short-rest, heart-rate-up style is the wrong tool. On your main lifts, take 2 to 3 minutes between sets so you can move real weight and add to it over time. That progressive load is the stimulus that builds muscle. Save the density and short rests for when you're cutting.",
       "goals": [
         "surplus"
       ]
@@ -2317,7 +2318,7 @@
       "audience": "all",
       "icon": "flag.checkered",
       "title": "Peak by doing less, not more, before the day",
-      "body": "In the final week before a race, match or test, cut your training volume by 40–60% but keep the intensity sharp. Backing off lets fatigue drain while fitness stays, so you turn up fresher and stronger. Cramming late adds tiredness, not fitness.",
+      "body": "In the final week before a race, match or test, cut your training volume by 40 to 60% but keep the intensity sharp. Backing off lets fatigue drain while fitness stays, so you turn up fresher and stronger. Cramming late adds tiredness, not fitness.",
       "goals": [
         "performance"
       ]
@@ -3520,7 +3521,7 @@
       "audience": "female",
       "icon": "arrow.triangle.2.circlepath",
       "title": "Build muscle and lose fat at once",
-      "body": "If you're new to lifting or returning after a break, body recomposition (gaining muscle while losing a little fat at the same time) is realistic at maintenance calories with enough protein and consistent strength work. It's slower than chasing one goal at a time, so judge it by your gym strength and progress photos, not the scale. Give it at least 8–12 weeks of steady lifting before you weigh up the results.",
+      "body": "If you're new to lifting or returning after a break, body recomposition (gaining muscle while losing a little fat at the same time) is realistic at maintenance calories with enough protein and consistent strength work. It's slower than chasing one goal at a time, so judge it by your gym strength and progress photos, not the scale. Give it at least 8 to 12 weeks of steady lifting before you weigh up the results.",
       "goals": [
         "balance"
       ],
@@ -3626,7 +3627,7 @@
       "audience": "female",
       "icon": "sunrise.fill",
       "title": "Start your protein at breakfast",
-      "body": "Many women eat less protein than their training needs, and breakfast is where it most often falls short. Your Nutrition tab shows your daily protein target: spread it across three or four meals, starting with a protein source in the morning, such as eggs, Greek yoghurt or a protein shake.",
+      "body": "Many women fall short of the protein their training needs, and breakfast is where the gap most often starts. Spread your protein across three or four meals, starting with a protein source in the morning, such as eggs, Greek yoghurt or a protein shake.",
       "learnMoreURL": "https://strathlon.com/guide-women-strength-and-fuelling#protein",
       "stage": "knowledge"
     },
@@ -4296,7 +4297,8 @@
       "title": "Your coach credits",
       "body": "You get 200 coach credits a month, up to 40 a day. Longer requests use more. Settings → Coach credits shows what's left and every pack you've bought.",
       "learnMoreURL": "https://strathlon.com/userguide-ai-coach#coach-credits",
-      "stage": "usage-premium"
+      "stage": "usage-premium",
+      "bodyTemplate": "You get {monthlyCredits} coach credits a month, up to {dailyCredits} a day. Longer requests use more. Settings → Coach credits shows what's left and every pack you've bought."
     },
     {
       "id": "nug_351",
@@ -4304,7 +4306,7 @@
       "audience": "all",
       "icon": "barcode.viewfinder",
       "title": "Barcodes: the photo is the scan",
-      "body": "On the AI Coach tab, tap the camera and photograph the pack with the barcode showing. Strathlon reads it on your phone and fills in the maker's own figures.",
+      "body": "On the AI Coach tab, tap the camera and photograph the pack with the barcode showing. Strathlon reads it on your phone, fills in the maker's own figures and asks how much you had.",
       "learnMoreURL": "https://strathlon.com/userguide-ai-coach#barcode-and-label",
       "stage": "usage-premium"
     },
@@ -4313,8 +4315,8 @@
       "category": "app-tip",
       "audience": "all",
       "icon": "text.viewfinder",
-      "title": "Barcode didn't match?",
-      "body": "If a pack's barcode finds nothing, three buttons appear under the card: Photograph the label, Describe it or Another photo. Photographing the label reads the printed nutrition table.",
+      "title": "Want a more exact number?",
+      "body": "When a pack's barcode finds a match, its figures appear on the card. For a more exact number, the reply offers one button, Photograph the label, which reads the printed nutrition table on the pack. The photo is sent to Anthropic's AI, through Strathlon's server, to read it.",
       "learnMoreURL": "https://strathlon.com/userguide-ai-coach#barcode-and-label",
       "stage": "usage-premium"
     },
