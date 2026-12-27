@@ -1,5 +1,5 @@
 {
-  "version": "1.3.3",
+  "version": "1.3.5",
   "teasers": [
     {
       "id": "tz_photo_macros",
@@ -14,7 +14,7 @@
         "F 18g"
       ],
       "blurred": [
-        "Leaves plenty of your {targetKcal} kcal and {proteinTarget}g protein for the rest of today — here's how I'd spread it…"
+        "Leaves plenty of your {targetKcal} kcal and {proteinTarget}g protein for the rest of today. Here's how I'd spread it…"
       ],
       "cta": "Add to today"
     },
@@ -50,8 +50,8 @@
       "id": "tz_offset_drink",
       "template": "chatQA",
       "audience": "all",
-      "question": "Few drinks with a mate tonight — how do I offset it?",
-      "replyLead": "Say around 500 kcal — a 45-minute brisk walk or a 25-minute run covers most of it. Or I trim tomorrow's target by ~150.",
+      "question": "Few drinks with a mate tonight. How do I offset it?",
+      "replyLead": "Say around 500 kcal, a 45-minute brisk walk or a 25-minute run covers most of it. Or I trim tomorrow's target by ~150.",
       "blurred": [
         "I'd keep protein up at dinner so the drinks don't leave you short, and…"
       ],
@@ -68,7 +68,7 @@
         "Training day"
       ],
       "question": "What should I eat after today's session?",
-      "replyLead": "Today you're aiming for {targetKcal} kcal and {proteinTarget}g protein — get a protein-and-carb meal in within a couple of hours.",
+      "replyLead": "Today you're aiming for {targetKcal} kcal and {proteinTarget}g protein. Get a protein-and-carb meal in within a couple of hours.",
       "macros": [
         "e.g. 640 kcal",
         "45g protein",
@@ -84,8 +84,8 @@
       "id": "tz_eating_out",
       "template": "chatQA",
       "audience": "all",
-      "question": "At an Italian place — what fits my day?",
-      "replyLead": "With your {targetKcal} kcal target, grilled fish and veg with one glass of wine fits comfortably — I'd skip the bread basket.",
+      "question": "At an Italian place. What fits my day?",
+      "replyLead": "With your {targetKcal} kcal target, grilled fish and veg with one glass of wine fits comfortably. I'd skip the bread basket.",
       "blurred": [
         "If you'd rather have the pasta, here's the swap that keeps you on track…"
       ],
@@ -98,8 +98,8 @@
       "id": "tz_bank_calories",
       "template": "chatQA",
       "audience": "all",
-      "question": "Dinner out at 8 — can I save room?",
-      "replyLead": "Yes — go a little lighter earlier and you'll have plenty of your {targetKcal} kcal left for tonight, no damage done.",
+      "question": "Dinner out at 8. Can I save room?",
+      "replyLead": "Yes. Go a little lighter earlier and you'll have plenty of your {targetKcal} kcal left for tonight, no damage done.",
       "blurred": [
         "Keep breakfast protein-heavy so you're not starving by dinner, and…"
       ],
@@ -124,7 +124,7 @@
       "template": "chatQA",
       "audience": "all",
       "question": "Can you fit my mum's lasagne into today?",
-      "replyLead": "A normal portion's around 620 kcal — that fits. Have a lighter lunch and skip the garlic bread and you're on target.",
+      "replyLead": "A normal portion's around 620 kcal. That fits. Have a lighter lunch and skip the garlic bread and you're on target.",
       "blurred": [
         "Add a side salad to fill the plate without spending your remaining…"
       ],
@@ -137,8 +137,8 @@
       "id": "tz_reset",
       "template": "chatQA",
       "audience": "all",
-      "question": "Big weekend of eating — how do I reset Monday?",
-      "replyLead": "Don't panic — a weekend's a blip on the trend. Back to your normal targets today, extra water, a walk. No crash diet.",
+      "question": "Big weekend of eating. How do I reset Monday?",
+      "replyLead": "Don't panic. A weekend's a blip on the trend. Back to your normal targets today, extra water, a walk. No crash diet.",
       "blurred": [
         "Your weight will settle in a few days as the water clears, so…"
       ],
@@ -152,8 +152,8 @@
       "template": "chatQA",
       "audience": "all",
       "note": "Tonight: your planned session",
-      "question": "Short on time tonight — can we shorten it?",
-      "replyLead": "Absolutely — here's a tight 25-minute version that keeps the hard part and trims the filler.",
+      "question": "Short on time tonight, can we shorten it?",
+      "replyLead": "Absolutely, here's a tight 25-minute version that keeps the hard part and trims the filler.",
       "blurred": [
         "1. 5-min easy warm-up.  2. Straight into the working sets at the same effort…"
       ],
@@ -163,9 +163,9 @@
       "id": "tz_lifting_snap",
       "template": "chatQA",
       "audience": "all",
-      "note": "Snap to fill — weight panel",
+      "note": "Snap to fill, weight panel",
       "question": "Do I really have to type every weight?",
-      "replyLead": "No — point your camera at the dumbbell, plate, machine display or your logbook and I read the number and fill it in for you.",
+      "replyLead": "No. Point your camera at the dumbbell, plate, machine display or your logbook and I read the number and fill it in for you.",
       "blurred": [
         "It learns your usual weights too, so most sets are one tap next time…"
       ],
@@ -175,8 +175,8 @@
       "id": "tz_readiness",
       "template": "chatQA",
       "audience": "all",
-      "question": "Slept badly and legs are sore — train or rest?",
-      "replyLead": "Your heart-rate recovery's down a touch and it's a hard day — I'd swap it for an easy 20-minute jog and hit the intervals tomorrow.",
+      "question": "Slept badly and legs are sore. Train or rest?",
+      "replyLead": "Your heart-rate recovery's down a touch and it's a hard day. I'd swap it for an easy 20-minute jog and hit the intervals tomorrow.",
       "blurred": [
         "Push fluids and protein today so the legs come back quicker, and…"
       ],
@@ -186,8 +186,8 @@
       "id": "tz_no_gym",
       "template": "chatQA",
       "audience": "all",
-      "question": "Away with no gym — a 20-minute hotel-room session?",
-      "replyLead": "Easy — a bodyweight circuit that still hits legs, push and core. Four rounds, no kit needed.",
+      "question": "Away with no gym. A 20-minute hotel-room session?",
+      "replyLead": "Easy. A bodyweight circuit that still hits legs, push and core. Four rounds, no kit needed.",
       "blurred": [
         "1. 40s squats  2. 40s press-ups  3. 40s reverse lunges  4…"
       ],
@@ -197,7 +197,7 @@
       "id": "tz_event_prep",
       "template": "chatQA",
       "audience": "all",
-      "question": "Got a 5k in 3 weeks — how do I eat and train?",
+      "question": "Got a 5k in 3 weeks. How do I eat and train?",
       "replyLead": "Three weeks is plenty. Add one easy run, keep carbs up on run days, and taper the last few. Week 1 looks like…",
       "blurred": [
         "Mon easy 3k · Wed intervals · Sat at parkrun pace, then…"
@@ -208,8 +208,8 @@
       "id": "tz_maintenance",
       "template": "chatQA",
       "audience": "all",
-      "question": "When do I switch to maintenance — and what changes?",
-      "replyLead": "When you reach your goal I ease your calories up gradually so the loss holds — no cliff-edge. Here's how it'd go for you.",
+      "question": "When do I switch to maintenance, and what changes?",
+      "replyLead": "When you reach your goal I ease your calories up gradually so the loss holds, no cliff-edge. Here's how it'd go for you.",
       "blurred": [
         "Week 1 add about 150 kcal, keep your training the same, and watch the…"
       ],
@@ -222,9 +222,9 @@
       "id": "tz_explain_gap",
       "template": "chart",
       "audience": "all",
-      "title": "Predicted vs actual — they've drifted apart.",
+      "title": "Predicted vs actual. They've drifted apart.",
       "blurred": [
-        "Some of the gap is likely patchy data — you logged food on 3 of the last 7 days. Your sleep also looks…"
+        "Some of the gap is likely patchy data. You logged food on 3 of the last 7 days. Your sleep also looks…"
       ],
       "cta": "Explain my gap"
     },
@@ -234,7 +234,7 @@
       "audience": "all",
       "title": "Your lifts are climbing. Here's the read.",
       "blurred": [
-        "The weight you're putting on the bar has trended up over the last few weeks - the pace says you're ready to push the next jump on…"
+        "The weight you're putting on the bar has trended up over the last few weeks, and the pace says you're ready to push the next jump on…"
       ],
       "cta": "Analyse my strength"
     },
@@ -252,7 +252,7 @@
       "id": "tz_strength_pr",
       "template": "chart",
       "audience": "all",
-      "title": "New personal record — how'd you get here?",
+      "title": "New personal record. How'd you get here?",
       "blurred": [
         "You just lifted heavier than you ever have. Here's what's driving it, and the movers I'd keep leaning on to keep the streak going…"
       ],
@@ -277,7 +277,7 @@
           "logged"
         ]
       ],
-      "replyLead": "Steady work — enough logged for me to trust the trend, not the noise. The one thing I'd change this week is—",
+      "replyLead": "Steady work. Enough logged for me to trust the trend, not the noise. The one thing I'd change this week is",
       "blurred": [
         "———————————————"
       ],
@@ -289,7 +289,7 @@
       "audience": "all",
       "note": "From the Health data you've shared",
       "question": "What's my heart-rate recovery telling me?",
-      "replyLead": "Your heart rate drops nicely in the first minute after hard efforts — a good sign you're recovering well between sets, and it tends to improve as you get fitter.",
+      "replyLead": "Your heart rate drops nicely in the first minute after hard efforts, a good sign you're recovering well between sets, and it tends to improve as you get fitter.",
       "blurred": [
         "If it dips for a few days in a row it can mean you're under-recovered, so…"
       ],
@@ -310,8 +310,8 @@
       "id": "tz_plateau",
       "template": "chatQA",
       "audience": "all",
-      "question": "Scale hasn't moved in 2 weeks — why?",
-      "replyLead": "Your trend's actually still edging down — the daily number just bounces. But logging's been light, so some may be untracked extras.",
+      "question": "Scale hasn't moved in 2 weeks. Why?",
+      "replyLead": "Your trend's actually still edging down, the daily number just bounces. But logging's been light, so some may be untracked extras.",
       "blurred": [
         "Two things I'd try this week: 1. Log the weekends too, even roughly.  2…"
       ],
@@ -324,8 +324,8 @@
       "id": "tz_on_track",
       "template": "chatQA",
       "audience": "all",
-      "question": "Missed my session and logging yesterday — off track?",
-      "replyLead": "Not at all — one day doesn't move the trend, and you're still down over the month. Just pick up today's plan as normal.",
+      "question": "Missed my session and logging yesterday. Off track?",
+      "replyLead": "Not at all. One day doesn't move the trend, and you're still down over the month. Just pick up today's plan as normal.",
       "blurred": [
         "If it helps I can shuffle this week so you don't feel like you're chasing…"
       ],
@@ -350,7 +350,7 @@
       "template": "chatQA",
       "audience": "all",
       "question": "How am I doing vs last month?",
-      "replyLead": "Better on what matters — more training days and a steadier weight trend. Logging slipped a little, though.",
+      "replyLead": "Better on what matters, more training days and a steadier weight trend. Logging slipped a little, though.",
       "blurred": [
         "Tighten the weekends and next month could be your best yet, because…"
       ],
@@ -362,9 +362,9 @@
       "audience": "female",
       "note": "Day 22 · Luteal · from Apple Health, opt-in",
       "question": "Should I change anything this week?",
-      "replyLead": "You're in your luteal phase, so a bigger appetite and a dip in energy are normal — I'd nudge your target up a little and keep runs easy.",
+      "replyLead": "You're in your luteal phase, so a bigger appetite and a dip in energy are normal. I'd nudge your target up a little and keep runs easy.",
       "blurred": [
-        "Iron- and magnesium-rich meals help this week — for example…"
+        "Iron- and magnesium-rich meals help this week, for example…"
       ],
       "cta": "Turn on cycle coaching",
       "goals": [

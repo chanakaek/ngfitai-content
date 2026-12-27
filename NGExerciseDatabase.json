@@ -1,5 +1,5 @@
 {
- "version": "1.31.2.1",
+ "version": "1.31.9",
  "exercises": [
   {
    "id": "incline-db-press",
@@ -89,6 +89,12 @@
      "tempo": "3-0-1",
      "tip": "Full ROM. Squeeze at peak contraction.",
      "group": ""
+    }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: set the seat so the handles sit at mid-chest, elbows about 45 degrees from the body, and start with the hands in front of the chest rather than stretched back. Lighten the load. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -185,6 +191,12 @@
      "tip": "Lighter. Shoulder health and definition.",
      "group": ""
     }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: shorten the range and keep the thumbs up; height comes after comfort. Light weight. If it hurts, stop and ask a physio.",
+     "isAdapted": true
+    }
    }
   },
   {
@@ -252,15 +264,15 @@
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "Long-head emphasis.",
-     "group": ""
+     "tip": "Long-head emphasis. Rest, then repeat.",
+     "group": "E2"
     },
     "3": {
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Hinge at elbow only.",
-     "group": ""
+     "tip": "Hinge at elbow only. Rest, then repeat.",
+     "group": "C3"
     },
     "maintenance": {
      "sets": "3",
@@ -305,15 +317,15 @@
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Controlled, focus on chest squeeze.",
-     "group": ""
+     "tip": "Controlled, focus on chest squeeze. Rest, then repeat.",
+     "group": "D2"
     },
     "3": {
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "Full stretch. Squeeze at peak.",
-     "group": ""
+     "tip": "Full stretch. Squeeze at peak. Straight to C3.",
+     "group": "C2"
     },
     "maintenance": {
      "sets": "3",
@@ -399,15 +411,15 @@
      "sets": "3",
      "reps": "20",
      "tempo": "2-1-1",
-     "tip": "Arms straight. Pull to chest width.",
-     "group": ""
+     "tip": "Arms straight. Pull to chest width. Rest, then repeat.",
+     "group": "F2"
     },
     "3": {
      "sets": "3",
      "reps": "20",
      "tempo": "2-1-1",
-     "tip": "Arms straight. Rotator cuff health.",
-     "group": ""
+     "tip": "Arms straight. Rotator cuff health. Rest, then repeat.",
+     "group": "D3"
     },
     "maintenance": {
      "sets": "3",
@@ -422,7 +434,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: lighter band, reduce the external-rotation range if painful, focus on scapular retraction.",
+     "tip": "SHOULDER ADAPTED: lighter band and a shorter pull; focus on squeezing the shoulder blades together. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -496,15 +508,15 @@
      "sets": "3",
      "reps": "8",
      "tempo": "3-0-1",
-     "tip": "Add weight via belt.",
-     "group": ""
+     "tip": "Add weight via belt. Straight to D2.",
+     "group": "D1"
     },
     "3": {
      "sets": "3",
      "reps": "8",
      "tempo": "3-0-1",
-     "tip": "Add weight via belt or dumbbell between legs. Elbows back.",
-     "group": ""
+     "tip": "Add weight via belt or dumbbell between legs. Elbows back. Straight to C2.",
+     "group": "C1"
     },
     "maintenance": {
      "sets": "3",
@@ -545,15 +557,15 @@
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Press at 45°.",
-     "group": ""
+     "tip": "Press at 45°. Straight to E2.",
+     "group": "E1"
     },
     "3": {
      "sets": "4",
      "reps": "8",
      "tempo": "2-0-1",
-     "tip": "Press at 45°.",
-     "group": ""
+     "tip": "Press at 45°. Straight to D2.",
+     "group": "D1"
     },
     "maintenance": {
      "sets": "3",
@@ -602,15 +614,15 @@
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "High cables. Squeeze at bottom.",
-     "group": ""
+     "tip": "High cables. Squeeze at bottom. Straight to F2.",
+     "group": "F1"
     },
     "3": {
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "High cables. Full stretch.",
-     "group": ""
+     "tip": "High cables. Full stretch. Straight to D3.",
+     "group": "D2"
     },
     "maintenance": {
      "sets": "3",
@@ -667,7 +679,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: wider grip only. Pull to upper chest, no behind-neck.",
+     "tip": "SHOULDER ADAPTED: bring the hands in to about shoulder width, pull to the upper chest in front of the head, and stop short of a full stretch at the top. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -850,8 +862,8 @@
      "sets": "4",
      "reps": "12",
      "tempo": "3-0-1",
-     "tip": "Elbows fixed. Full extension.",
-     "group": ""
+     "tip": "Elbows fixed. Full extension. Rest, then repeat.",
+     "group": "C3"
     },
     "maintenance": {
      "sets": "3",
@@ -909,6 +921,12 @@
      "tip": "Neutral grip. Heavy. Elbows fixed.",
      "group": ""
     }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: keep the elbows against the ribs so the shoulder cannot take over. If it hurts, stop and ask a physio.",
+     "isAdapted": true
+    }
    }
   },
   {
@@ -931,8 +949,8 @@
      "sets": "4",
      "reps": "12",
      "tempo": "3-0-1",
-     "tip": "Longer ROM. Great stretch.",
-     "group": ""
+     "tip": "Longer ROM. Great stretch. Rest, then repeat.",
+     "group": "D2"
     },
     "3": {
      "sets": "4",
@@ -952,6 +970,10 @@
    "injuryAdaptations": {
     "elbow": {
      "tip": "ELBOW ADAPTED: lighter load, neutral grip, and stop before the elbow reaches its end range.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: set the bench more upright so the arms do not hang far behind the body, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -976,15 +998,15 @@
      "sets": "4",
      "reps": "8",
      "tempo": "2-1-1",
-     "tip": "Heavy horizontal pull. Elbow past body.",
-     "group": ""
+     "tip": "Heavy horizontal pull. Elbow past body. Straight to E2.",
+     "group": "E1"
     },
     "3": {
      "sets": "4",
      "reps": "8",
      "tempo": "2-1-1",
-     "tip": "Pull to hip not ribcage. Elbow past body.",
-     "group": ""
+     "tip": "Pull to the hip. Elbow past body. Straight to C3.",
+     "group": "C2"
     },
     "maintenance": {
      "sets": "4",
@@ -997,6 +1019,10 @@
    "injuryAdaptations": {
     "lowerBack": {
      "tip": "LOWER BACK ADAPTED: brace the chest on an incline bench (chest-supported) and use light dumbbells; keep the spine neutral.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: pull to the lower ribs with the elbows close to the body, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -1021,15 +1047,15 @@
      "sets": "4",
      "reps": "6",
      "tempo": "2-0-2",
-     "tip": "Add weight via belt. Full dead hang.",
-     "group": ""
+     "tip": "Add weight via belt. Full dead hang. Straight to D2.",
+     "group": "D1"
     },
     "3": {
      "sets": "4",
      "reps": "5-6",
      "tempo": "3-0-2",
-     "tip": "Add weight via belt. Full dead hang.",
-     "group": ""
+     "tip": "Add weight via belt. Full dead hang. Straight to C2.",
+     "group": "C1"
     },
     "maintenance": {
      "sets": "4",
@@ -1066,15 +1092,15 @@
      "sets": "3",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Arms straight. Push to hips.",
-     "group": ""
+     "tip": "Arms straight. Push to hips. Rest, then repeat.",
+     "group": "F2"
     },
     "3": {
      "sets": "3",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Arms straight. Push to hips.",
-     "group": ""
+     "tip": "Arms straight. Push to hips. Straight to D3.",
+     "group": "D2"
     },
     "maintenance": {
      "sets": "3",
@@ -1082,6 +1108,12 @@
      "tempo": "2-0-1",
      "tip": "Pure lat engagement. Arms locked straight.",
      "group": ""
+    }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: start with the bar at head height rather than overhead, keep the elbows soft, and push to the hips. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -1105,15 +1137,15 @@
      "sets": "4",
      "reps": "15",
      "tempo": "2-1-1",
-     "tip": "Rear delt squeeze.",
-     "group": ""
+     "tip": "Rear delt squeeze. Rest, then repeat.",
+     "group": "E2"
     },
     "3": {
      "sets": "3",
      "reps": "15",
      "tempo": "2-1-1",
-     "tip": "Rear delt squeeze. Full ROM.",
-     "group": ""
+     "tip": "Rear delt squeeze. Full ROM. Rest, then repeat.",
+     "group": "D3"
     },
     "maintenance": {
      "sets": "3",
@@ -1179,6 +1211,10 @@
     },
     "lowerBack": {
      "tip": "LOWER-BACK FRIENDLY: use a safety-bar or goblet load, reduce depth, brace the core hard, or sub the leg press.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: take a wider grip on the bar and let the elbows point down so the shoulders are not pulled back. Lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    },
@@ -1509,6 +1545,10 @@
     "hamstring": {
      "tip": "HAMSTRING ADAPTED: reduce the range so the stretch is mild and keep a soft knee.",
      "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: take a wider grip on the bar and let the elbows point down so the shoulders are not pulled back. Lighten the load. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -1634,8 +1674,8 @@
      "sets": "3",
      "reps": "5",
      "tempo": "5-0-1",
-     "tip": "Maximum eccentric control.",
-     "group": ""
+     "tip": "Maximum eccentric control. Straight to E2.",
+     "group": "E1"
     },
     "maintenance": {
      "sets": "3",
@@ -1680,8 +1720,8 @@
      "sets": "4",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Unloaded. Full hip extension.",
-     "group": ""
+     "tip": "Unloaded. Full hip extension. Straight to E3.",
+     "group": "E2"
     },
     "maintenance": {
      "sets": "3",
@@ -1846,8 +1886,8 @@
      "sets": "4",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Seated. Full range, controlled.",
-     "group": ""
+     "tip": "Seated. Full range, controlled. Rest, then repeat.",
+     "group": "E3"
     },
     "maintenance": {
      "sets": "3",
@@ -1922,8 +1962,8 @@
      "sets": "4",
      "reps": "10",
      "tempo": "3-0-1",
-     "tip": "Unilateral quad/glute strength + balance. 10 per side, control the depth.",
-     "group": ""
+     "tip": "Unilateral quad/glute strength + balance. 10 per side, control the depth. Straight to G2.",
+     "group": "G1"
     },
     "3": {
      "sets": "4",
@@ -1979,8 +2019,8 @@
      "sets": "4",
      "reps": "15",
      "tempo": "2-1-1",
-     "tip": "Quad isolation. Pause at lockout, no swinging the weight.",
-     "group": ""
+     "tip": "Quad isolation. Pause at lockout, smooth and controlled. Rest, then repeat.",
+     "group": "G2"
     },
     "3": {
      "sets": "4",
@@ -2142,7 +2182,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press at an incline rather than straight overhead, use a neutral grip and stop at a pain-free height.",
+     "tip": "SHOULDER ADAPTED: neutral grip with the elbows about 45 degrees from the body. Lower only as far as stays comfortable, not into a deep stretch, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -2237,6 +2277,12 @@
      "tip": "Strict. No momentum.",
      "group": ""
     }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: shorten the range and keep the thumbs up; height comes after comfort. Light weight. If it hurts, stop and ask a physio.",
+     "isAdapted": true
+    }
    }
   },
   {
@@ -2327,7 +2373,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: skip the rotation, press with a neutral grip only to eye height, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -2383,7 +2429,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: lighter band, reduce the external-rotation range if painful, focus on scapular retraction.",
+     "tip": "SHOULDER ADAPTED: lighter band and a shorter pull; focus on squeezing the shoulder blades together. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -2529,7 +2575,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: wider grip only. Pull to upper chest, no behind-neck.",
+     "tip": "SHOULDER ADAPTED: hands about shoulder width, pull to the upper chest in front of the head, and stop short of a full stretch at the top. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -2830,6 +2876,12 @@
      "tip": "Strict form. No momentum.",
      "group": ""
     }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: shorten the range and keep the thumbs up; height comes after comfort. Light weight. If it hurts, stop and ask a physio.",
+     "isAdapted": true
+    }
    }
   },
   {
@@ -2957,8 +3009,8 @@
      "sets": "3",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "Elbows flare. Stop at chin.",
-     "group": ""
+     "tip": "Elbows flare. Stop at chin. Straight to D3.",
+     "group": "D2"
     },
     "maintenance": {
      "sets": "3",
@@ -3019,6 +3071,12 @@
      "tip": "Alternating. Shoulder height only.",
      "group": ""
     }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: raise only to chest height, thumbs up, with lighter dumbbells. If it hurts, stop and ask a physio.",
+     "isAdapted": true
+    }
    }
   },
   {
@@ -3041,8 +3099,8 @@
      "sets": "4",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Shoulder height.",
-     "group": ""
+     "tip": "Shoulder height. Straight to F2.",
+     "group": "F1"
     },
     "3": {
      "sets": "4",
@@ -3057,6 +3115,12 @@
      "tempo": "2-1-1",
      "tip": "Heavy. 1-second hold at peak.",
      "group": ""
+    }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: raise to just below shoulder height and go lighter than usual. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -3080,15 +3144,15 @@
      "sets": "3",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Y angle strictly maintained.",
-     "group": ""
+     "tip": "Y angle strictly maintained. Rest, then repeat.",
+     "group": "E2"
     },
     "3": {
      "sets": "3",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Y angle. Full range.",
-     "group": ""
+     "tip": "Y angle. Full range. Rest, then repeat.",
+     "group": "D3"
     },
     "maintenance": {
      "sets": "3",
@@ -3195,6 +3259,12 @@
      "tip": "Neutral grip. Hold at peak. Brachialis emphasis.",
      "group": ""
     }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: keep the elbows against the ribs so the shoulder cannot take over. If it hurts, stop and ask a physio.",
+     "isAdapted": true
+    }
    }
   },
   {
@@ -3224,8 +3294,8 @@
      "sets": "4",
      "reps": "12",
      "tempo": "3-0-1",
-     "tip": "Longer ROM.",
-     "group": ""
+     "tip": "Longer ROM. Straight to C2.",
+     "group": "C1"
     },
     "maintenance": {
      "sets": "3",
@@ -3238,6 +3308,10 @@
    "injuryAdaptations": {
     "elbow": {
      "tip": "ELBOW ADAPTED: lighter load, neutral grip, and stop before the elbow reaches its end range.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: set the bench more upright so the arms do not hang far behind the body, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -3315,8 +3389,8 @@
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Long-head emphasis.",
-     "group": ""
+     "tip": "Long-head emphasis. Rest, then repeat.",
+     "group": "C3"
     },
     "maintenance": {
      "sets": "3",
@@ -3378,6 +3452,12 @@
      "tip": "Neutral grip throughout. No wrist loading.",
      "group": ""
     }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: palms facing, elbows close to the body, lower only as far as stays comfortable and lighten the load. If it hurts, stop and ask a physio.",
+     "isAdapted": true
+    }
    }
   },
   {
@@ -3400,8 +3480,8 @@
      "sets": "4",
      "reps": "10",
      "tempo": "3-0-1",
-     "tip": "Lower to forehead. Elbows fixed.",
-     "group": ""
+     "tip": "Lower to forehead. Elbows fixed. Rest, then repeat.",
+     "group": "E2"
     },
     "3": {
      "sets": "4",
@@ -3424,7 +3504,7 @@
      "isAdapted": true
     },
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: keep the upper arms pointing straight up rather than letting them drift back over the head, lower only as far as stays comfortable, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -3449,8 +3529,8 @@
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "Overhand grip. Elbows fixed.",
-     "group": ""
+     "tip": "Overhand grip. Elbows fixed. Straight to F2.",
+     "group": "F1"
     },
     "3": {
      "sets": "4",
@@ -3494,15 +3574,15 @@
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "Constant cable tension throughout the rep.",
-     "group": ""
+     "tip": "Constant cable tension throughout the rep. Rest, then repeat.",
+     "group": "D2"
     },
     "3": {
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "Squeeze hard at lockout, control the return.",
-     "group": ""
+     "tip": "Squeeze hard at lockout, control the return. Straight to C3.",
+     "group": "C2"
     },
     "maintenance": {
      "sets": "3",
@@ -3543,15 +3623,15 @@
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "Don't swing. The cable keeps tension at the bottom of the rep.",
-     "group": ""
+     "tip": "Elbows pinned. The cable keeps tension at the bottom of the rep. Straight to D2.",
+     "group": "D1"
     },
     "3": {
      "sets": "4",
      "reps": "12",
      "tempo": "2-0-1",
-     "tip": "Squeeze hard at the top, controlled return.",
-     "group": ""
+     "tip": "Squeeze hard at the top, controlled return. Straight to D3.",
+     "group": "D2"
     },
     "maintenance": {
      "sets": "4",
@@ -3588,15 +3668,15 @@
      "sets": "4",
      "reps": "10",
      "tempo": "3-0-1",
-     "tip": "Deep stretch each rep, the preacher pad kills the swing.",
-     "group": ""
+     "tip": "Deep stretch each rep, the preacher pad kills the swing. Straight to E2.",
+     "group": "E1"
     },
     "3": {
      "sets": "4",
      "reps": "10",
      "tempo": "3-0-1",
-     "tip": "Slow eccentric, no bouncing out of the bottom.",
-     "group": ""
+     "tip": "Slow eccentric, smooth turn at the bottom. Straight to D2.",
+     "group": "D1"
     },
     "maintenance": {
      "sets": "3",
@@ -3633,15 +3713,15 @@
      "sets": "4",
      "reps": "15",
      "tempo": "2-1-1",
-     "tip": "Peak-contraction move, light, strict.",
-     "group": ""
+     "tip": "Peak-contraction move, light, strict. Rest, then repeat.",
+     "group": "F2"
     },
     "3": {
      "sets": "4",
      "reps": "15",
      "tempo": "2-1-1",
-     "tip": "Hold the lockout a beat each rep.",
-     "group": ""
+     "tip": "Hold the lockout a beat each rep. Rest, then repeat.",
+     "group": "D3"
     },
     "maintenance": {
      "sets": "4",
@@ -3808,6 +3888,12 @@
      "tempo": "—",
      "tip": "Each side. Torso rotation. Anti-rotation core work.",
      "group": ""
+    }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: start the chop from chest height rather than above the head, keep the arms long and relaxed, and turn through the trunk. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -4143,6 +4229,10 @@
     "lowerBack": {
      "tip": "LOWER BACK ADAPTED: brace the chest on an incline bench (chest-supported) and use light dumbbells; keep the spine neutral.",
      "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: pull to the lower ribs with the elbows close to the body, and lighten the load. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -4437,6 +4527,10 @@
     "lowerBack": {
      "tip": "LOWER BACK ADAPTED: brace the chest on an incline bench (chest-supported) and use light dumbbells; keep the spine neutral.",
      "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: pull to the lower ribs with the elbows close to the body, and lighten the load. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -4541,7 +4635,7 @@
      "sets": "4",
      "reps": "5-6",
      "tempo": "3-1-1",
-     "tip": "5-6 reps EACH side. The closest thing to a heavy single-arm press at home. If you cannot control the descent, do the Wide Push-Up in this session instead and build up to it.",
+     "tip": "5 to 6 reps EACH side. The closest thing to a heavy single-arm press at home. If you cannot control the descent, do the Wide Push-Up in this session instead and build up to it.",
      "group": ""
     }
    },
@@ -4633,7 +4727,7 @@
      "sets": "4",
      "reps": "8",
      "tempo": "3-0-1",
-     "tip": "Underhand grip - this is your biceps strength work. Pull the chest to the edge, 2s squeeze, 3-second lower.",
+     "tip": "Underhand grip: this is your biceps strength work. Pull the chest to the edge, 2s squeeze, 3-second lower.",
      "group": ""
     }
    },
@@ -4677,6 +4771,10 @@
     "hip": {
      "tip": "HIP ADAPTED: keep the leg lift small and controlled.",
      "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: keep the arms by the sides or bent in a W shape rather than reaching overhead, and lift only a little. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -4693,7 +4791,7 @@
      "sets": "3",
      "reps": "12",
      "tempo": "2-1-1",
-     "tip": "Face down, thumbs up, arms overhead into a Y. Lower traps. Light and strict - quality over reps.",
+     "tip": "Face down, thumbs up, arms overhead into a Y. Lower traps. Light and strict, with quality over reps.",
      "group": ""
     }
    },
@@ -4721,7 +4819,7 @@
      "sets": "3",
      "reps": "12",
      "tempo": "2-1-1",
-     "tip": "Non-negotiable shoulder health work in maintenance - the home stand-in for face pulls. Slow sweeps, arms hovering the whole set.",
+     "tip": "Non-negotiable shoulder health work in maintenance, and the home stand-in for face pulls. Slow sweeps, arms hovering the whole set.",
      "group": ""
     }
    },
@@ -4749,7 +4847,7 @@
      "sets": "4",
      "reps": "6-8",
      "tempo": "3-1-1",
-     "tip": "6-8 reps EACH leg. Your primary lower-body strength movement at home. Rear foot on a chair, 3-second descent, pause at the bottom. Hold a bag or bottles to progress. If balance is the limit, do the Reverse Lunge in this session instead.",
+     "tip": "6 to 8 reps EACH leg. Your primary lower-body strength movement at home. Rear foot on a chair, 3-second descent, pause at the bottom. Hold a bag or bottles to progress. If balance is the limit, do the Reverse Lunge in this session instead.",
      "group": ""
     }
    },
@@ -4785,7 +4883,7 @@
      "sets": "4",
      "reps": "8",
      "tempo": "3-1-1",
-     "tip": "8 reps EACH leg. Hamstring hinge - the home replacement for the Romanian deadlift. Slow hinge, pause at the stretch, soft knee. Hold a weight to progress.",
+     "tip": "8 reps EACH leg. Hamstring hinge: the home replacement for the Romanian deadlift. Slow hinge, pause at the stretch, soft knee. Hold a weight to progress.",
      "group": ""
     }
    },
@@ -4821,7 +4919,7 @@
      "sets": "3",
      "reps": "10",
      "tempo": "2-2-1",
-     "tip": "10 reps EACH side. Glute strength - the home hip thrust. Drive through the heel, 2-second hold at full hip extension.",
+     "tip": "10 reps EACH side. Glute strength: the home hip thrust. Drive through the heel, 2-second hold at full hip extension.",
      "group": ""
     }
    },
@@ -4835,7 +4933,7 @@
      "isAdapted": true
     },
     "lowerBack": {
-     "tip": "LOWER BACK ADAPTED: ribs down, do not over-arch at the top - stop the lift level with the thigh.",
+     "tip": "LOWER BACK ADAPTED: ribs down, do not over-arch at the top, and stop the lift level with the thigh.",
      "isAdapted": true
     }
    }
@@ -4853,7 +4951,7 @@
      "sets": "3",
      "reps": "8-10",
      "tempo": "2-1-1",
-     "tip": "8-10 reps EACH leg. Quad and glute volume, and the knee-friendlier option in this session. Slow descent, pause at the bottom.",
+     "tip": "8 to 10 reps EACH leg. Quad and glute volume, and the knee-friendlier option in this session. Slow descent, pause at the bottom.",
      "group": ""
     }
    },
@@ -4885,7 +4983,7 @@
      "sets": "3",
      "reps": "15-20",
      "tempo": "2-0-2",
-     "tip": "15-20 reps EACH side. Glute medius - the home stand-in for the abduction machine, and what keeps the knees and hips healthy long term. Slow and strict; add a band if you have one.",
+     "tip": "15 to 20 reps EACH side. Glute medius: the home stand-in for the abduction machine, and what keeps the knees and hips healthy long term. Slow and strict; add a band if you have one.",
      "group": ""
     }
    },
@@ -4895,7 +4993,7 @@
      "isAdapted": true
     },
     "lowerBack": {
-     "tip": "LOWER BACK ADAPTED: keep the pelvis stacked and still - the trunk should not roll back with the knee.",
+     "tip": "LOWER BACK ADAPTED: keep the pelvis stacked and still, so the trunk does not roll back with the knee.",
      "isAdapted": true
     }
    }
@@ -5033,7 +5131,7 @@
      "sets": "3",
      "reps": "12",
      "tempo": "2-1-1",
-     "tip": "Shoulder health work to finish - keeps the overhead pressing pain-free long term. Slow slides, pause at the top with the arms tall, ribs down.",
+     "tip": "Shoulder health work to finish, which keeps the overhead pressing pain-free long term. Slow slides, pause at the top with the arms tall, ribs down.",
      "group": ""
     }
    },
@@ -5043,7 +5141,7 @@
      "isAdapted": true
     },
     "lowerBack": {
-     "tip": "LOWER BACK ADAPTED: keep the lower back flat against the wall throughout - do not let it arch to gain height.",
+     "tip": "LOWER BACK ADAPTED: keep the lower back flat against the wall throughout, and do not let it arch to gain height.",
      "isAdapted": true
     }
    }
@@ -5404,6 +5502,10 @@
     "lowerBack": {
      "tip": "LOWER BACK ADAPTED: brace one hand on a bench so the torso is fully supported; keep the spine neutral, light load.",
      "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: pull to the lower ribs with the elbows close to the body. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -5546,7 +5648,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: lighter band, reduce the external-rotation range if painful, focus on scapular retraction.",
+     "tip": "SHOULDER ADAPTED: lighter band and a shorter pull; focus on squeezing the shoulder blades together. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -5802,7 +5904,7 @@
      "isAdapted": true
     },
     "lowerBack": {
-     "tip": "LOWER BACK ADAPTED: keep the pelvis stacked and still - the trunk should not roll back with the knee.",
+     "tip": "LOWER BACK ADAPTED: keep the pelvis stacked and still, so the trunk does not roll back with the knee.",
      "isAdapted": true
     }
    }
@@ -5855,7 +5957,7 @@
      "isAdapted": true
     },
     "lowerBack": {
-     "tip": "LOWER BACK ADAPTED: ribs down, do not over-arch at the top - stop the lift level with the thigh.",
+     "tip": "LOWER BACK ADAPTED: ribs down, do not over-arch at the top, and stop the lift level with the thigh.",
      "isAdapted": true
     }
    }
@@ -6006,7 +6108,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: use low-to-high cable, arms stay below shoulder height.",
+     "tip": "SHOULDER ADAPTED: keep the hands below shoulder height at the top and the stretch at the bottom short. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -6031,15 +6133,15 @@
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Chest supported. Elbows past body.",
-     "group": ""
+     "tip": "Chest supported. Elbows past body. Straight to F2.",
+     "group": "F1"
     },
     "3": {
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Chest supported. Full ROM.",
-     "group": ""
+     "tip": "Chest supported. Full ROM. Straight to D2.",
+     "group": "D1"
     },
     "maintenance": {
      "sets": "4",
@@ -6084,15 +6186,15 @@
      "sets": "4",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Shoulder height strictly.",
-     "group": ""
+     "tip": "Shoulder height strictly. Rest, then repeat.",
+     "group": "D2"
     },
     "3": {
      "sets": "4",
      "reps": "15",
      "tempo": "2-0-1",
-     "tip": "Light weight. Shoulder height.",
-     "group": ""
+     "tip": "Light weight. Shoulder height. Straight to C3.",
+     "group": "C2"
     },
     "maintenance": {
      "sets": "3",
@@ -6188,15 +6290,15 @@
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "The rotation hits all three delt heads.",
-     "group": ""
+     "tip": "The rotation hits all three delt heads. Straight to D2.",
+     "group": "D1"
     },
     "3": {
      "sets": "4",
      "reps": "8",
      "tempo": "2-0-1",
-     "tip": "Smooth rotation, controlled descent throughout.",
-     "group": ""
+     "tip": "Smooth rotation, controlled descent throughout. Straight to C2.",
+     "group": "C1"
     },
     "maintenance": {
      "sets": "3",
@@ -6211,7 +6313,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: skip the rotation, press with a neutral grip only to eye height, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -6244,15 +6346,15 @@
      "sets": "4",
      "reps": "15",
      "tempo": "2-1-1",
-     "tip": "Light, high reps. Lead with the pinkies.",
-     "group": ""
+     "tip": "Light, high reps. Lead with the pinkies. Rest, then repeat.",
+     "group": "F2"
     },
     "3": {
      "sets": "4",
      "reps": "15",
      "tempo": "2-1-1",
-     "tip": "No swing, pure rear-delt isolation.",
-     "group": ""
+     "tip": "Strict and steady, pure rear-delt isolation. Rest, then repeat.",
+     "group": "C3"
     },
     "maintenance": {
      "sets": "4",
@@ -6267,7 +6369,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER FRIENDLY: light load, this balances the pressing. Keep it slow.",
+     "tip": "SHOULDER ADAPTED: light load, keep the arms below shoulder height, and keep it slow. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "lowerBack": {
@@ -7184,7 +7286,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: stagger your stance, lighter band, press to mid-chest only.",
+     "tip": "SHOULDER ADAPTED: stagger the stance, use a lighter band, and press straight out from the lower chest with the elbows about 45 degrees. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -7236,7 +7338,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: lighter band, reduce the external-rotation range if painful, focus on scapular retraction.",
+     "tip": "SHOULDER ADAPTED: lighter band and a shorter pull; focus on squeezing the shoulder blades together. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -7391,6 +7493,10 @@
     },
     "hip": {
      "tip": "HIP ADAPTED: keep the leg lift small and controlled.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: keep the arms by the sides or bent in a W shape rather than reaching overhead, and lift only a little. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -7634,7 +7740,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: use a thicker band for control and pull to chest height only, no overhead loading.",
+     "tip": "SHOULDER ADAPTED: use a thicker band for control, start with the hands in front of the head rather than straight overhead, and pull to the chest. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -7683,6 +7789,10 @@
    "injuryAdaptations": {
     "lowerBack": {
      "tip": "LOWER BACK ADAPTED: kneel tall or sit and support the chest; keep the spine neutral with no hip hinge.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: pull to the lower ribs with the elbows close to the body. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -8116,15 +8226,15 @@
      "sets": "3",
      "reps": "15",
      "tempo": "2-1-2",
-     "tip": "Straight to C2.",
-     "group": "C1"
+     "tip": "Rest, then repeat.",
+     "group": "I2"
     },
     "3": {
      "sets": "3",
      "reps": "12",
      "tempo": "2-1-2",
-     "tip": "Full stretch at the bottom, full contraction at the top. No bouncing. Straight to B3.",
-     "group": "B2"
+     "tip": "Full stretch at the bottom, full contraction at the top. Smooth reps. Rest, then repeat.",
+     "group": "F3"
     },
     "maintenance": {
      "sets": "4",
@@ -8853,7 +8963,7 @@
      "isAdapted": true
     },
     "lowerBack": {
-     "tip": "LOWER BACK ADAPTED: keep the lower back flat against the wall throughout - do not let it arch to gain height.",
+     "tip": "LOWER BACK ADAPTED: keep the lower back flat against the wall throughout, and do not let it arch to gain height.",
      "isAdapted": true
     }
    }
@@ -9001,7 +9111,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: lighter dumbbells and hinge deeper (closer to 90 degrees) to reduce shoulder load.",
+     "tip": "SHOULDER ADAPTED: lighter dumbbells, soft elbows, and raise only to shoulder height. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "lowerBack": {
@@ -9053,7 +9163,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: lighter dumbbells and raise to ear height ONLY, no higher, to prevent impingement.",
+     "tip": "SHOULDER ADAPTED: lighter dumbbells, thumbs up, and raise only to shoulder height, no higher. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -9101,7 +9211,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: raise to shoulder height ONLY. Stop before the impingement zone. Lighter band.",
+     "tip": "SHOULDER ADAPTED: raise to shoulder height only and stop below any pinch. Lighter band. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -9149,7 +9259,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: lighter band, reduce the external-rotation range if painful, focus on scapular retraction.",
+     "tip": "SHOULDER ADAPTED: lighter band and a shorter pull; focus on squeezing the shoulder blades together. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -9841,6 +9951,10 @@
     "hip": {
      "tip": "HIP ADAPTED: keep the leg lift small and controlled.",
      "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: keep the arms by the sides or bent in a W shape rather than reaching overhead, and lift only a little. If it hurts, stop and ask a physio.",
+     "isAdapted": true
     }
    }
   },
@@ -10193,7 +10307,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: lighter band, reduce the external-rotation range if painful, focus on scapular retraction.",
+     "tip": "SHOULDER ADAPTED: lighter band and a shorter pull; focus on squeezing the shoulder blades together. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -10835,6 +10949,20 @@
      "tip": "Chest on an incline bench. Pull elbows past the torso, squeeze 1s. Zero lower-back load.",
      "group": ""
     },
+    "2": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "Chest supported. Elbows past body. Rest, then repeat.",
+     "group": "F2"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "Chest supported. Full ROM. Rest, then repeat.",
+     "group": "D3"
+    },
     "maintenance": {
      "sets": "4",
      "reps": "8",
@@ -10873,6 +11001,20 @@
      "tempo": "2-0-1",
      "tip": "Half-kneeling or standing. Press along the bar's arc, a shoulder-friendly angle, not straight overhead.",
      "group": ""
+    },
+    "2": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "Press at 45°. Rest, then repeat.",
+     "group": "E2"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "8",
+     "tempo": "2-0-1",
+     "tip": "Press at 45°. Rest, then repeat.",
+     "group": "C3"
     },
     "maintenance": {
      "sets": "3",
@@ -10921,15 +11063,15 @@
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Upright torso, full depth each rep.",
-     "group": ""
+     "tip": "Upright torso, full depth each rep. Straight to D2.",
+     "group": "D1"
     },
     "3": {
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Control the descent, drive up through mid-foot.",
-     "group": ""
+     "tip": "Control the descent, drive up through mid-foot. Straight to C2.",
+     "group": "C1"
     },
     "maintenance": {
      "sets": "4",
@@ -10977,15 +11119,15 @@
      "sets": "4",
      "reps": "8",
      "tempo": "2-0-1",
-     "tip": "The only vertical pull in the full-body day.",
-     "group": ""
+     "tip": "The only vertical pull in the full-body day. Rest, then repeat.",
+     "group": "D2"
     },
     "3": {
      "sets": "4",
      "reps": "8",
      "tempo": "2-0-1",
-     "tip": "Full range, no kip.",
-     "group": ""
+     "tip": "Full range, strict reps. Straight to C3.",
+     "group": "C2"
     },
     "maintenance": {
      "sets": "4",
@@ -11837,7 +11979,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: pull to the lower ribs rather than the chest, and keep the elbows close to the body throughout.",
+     "tip": "SHOULDER ADAPTED: keep the elbows a little below shoulder height and pull toward the chin, stopping before any pinch. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -11935,7 +12077,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: slide the arms out only as far as the shoulder stays comfortable, keep the ribs down, and shorten the range. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "lowerBack": {
@@ -12123,15 +12265,15 @@
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Rest, then repeat.",
-     "group": "I2"
+     "tip": "Straight to C2.",
+     "group": "C1"
     },
     "3": {
      "sets": "4",
      "reps": "10",
      "tempo": "2-0-1",
-     "tip": "Full range, 1s squeeze at the top, slow to the bottom. Rest, then repeat.",
-     "group": "F3"
+     "tip": "Full range, 1s squeeze at the top, slow to the bottom. Straight to B3.",
+     "group": "B2"
     },
     "maintenance": {
      "sets": "3",
@@ -12302,7 +12444,7 @@
      "isAdapted": true
     },
     "lowerBack": {
-     "tip": "LOWER BACK ADAPTED: keep the lower back flat against the wall throughout - do not let it arch to gain height.",
+     "tip": "LOWER BACK ADAPTED: keep the lower back flat against the wall throughout, and do not let it arch to gain height.",
      "isAdapted": true
     }
    }
@@ -12649,7 +12791,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: keep the feet low and the range shallow; stop before any overhead pinch. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -12702,7 +12844,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: keep the arms lower than shoulder height and lead with the thumbs up; range before height.",
+     "tip": "SHOULDER ADAPTED: open the arms wider into a Y if straight overhead pinches, keep the lift small, and lead with the thumbs up. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "lowerBack": {
@@ -12906,7 +13048,7 @@
      "isAdapted": true
     },
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: slide the forearms out only as far as the shoulder stays comfortable, and keep the elbows narrow. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "lowerBack": {
@@ -13061,7 +13203,7 @@
      "isAdapted": true
     },
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: use a higher surface so the upper arms stay lower, and keep the range comfortable. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -13258,7 +13400,7 @@
      "reps": "10",
      "tempo": "2-0-1",
      "tip": "Rest, then repeat.",
-     "group": "G2"
+     "group": "H2"
     },
     "3": {
      "sets": "4",
@@ -13371,7 +13513,7 @@
      "reps": "10",
      "tempo": "2-0-1",
      "tip": "Rest, then repeat.",
-     "group": "H2"
+     "group": "G2"
     },
     "3": {
      "sets": "4",
@@ -13454,7 +13596,7 @@
      "isAdapted": true
     },
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: work below shoulder height only, or press at an angle rather than straight overhead.",
+     "tip": "SHOULDER ADAPTED: keep the elbows in front of the body rather than reaching fully overhead, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "lowerBack": {
@@ -13563,7 +13705,7 @@
      "isAdapted": true
     },
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: work below shoulder height only, or press at an angle rather than straight overhead.",
+     "tip": "SHOULDER ADAPTED: keep the elbows in front of the body rather than reaching fully overhead, and use a lighter band. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -13702,7 +13844,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: work below shoulder height only, or press at an angle rather than straight overhead.",
+     "tip": "SHOULDER ADAPTED: press up and forward no higher than shoulder height, elbows about 45 degrees, with a lighter band. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -13921,7 +14063,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press at an incline rather than straight overhead, use a neutral grip and stop at a pain-free height.",
+     "tip": "SHOULDER ADAPTED: keep the elbows tucked close to the body and lower only as far as stays comfortable; stopping a few centimetres above the chest is fine. Lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -13949,7 +14091,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press at an incline rather than straight overhead, use a neutral grip and stop at a pain-free height.",
+     "tip": "SHOULDER ADAPTED: handles at mid-chest height, elbows about 45 degrees from the body, and start with the hands in front of the chest rather than stretched back. Lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -14079,7 +14221,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: pull to the lower ribs with the elbows close to the body.",
+     "tip": "SHOULDER ADAPTED: pull the handle to the collarbone, and let the arms rise only as high as stays comfortable at the top rather than a full stretch. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -14152,6 +14294,10 @@
     },
     "ankle": {
      "tip": "ANKLE ADAPTED: raise the heels slightly and reduce the depth.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: cross the arms over the bar if the front rack position pinches, let the elbows sit a little lower, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -14347,7 +14493,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press at an incline rather than straight overhead, use a neutral grip and stop at a pain-free height.",
+     "tip": "SHOULDER ADAPTED: neutral grip with the elbows about 45 degrees from the body. Lower only as far as stays comfortable, not into a deep stretch, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -14469,7 +14615,7 @@
    ],
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: skip the rotation, press with a neutral grip only to eye height, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -14675,7 +14821,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press at an incline rather than straight overhead, use a neutral grip and stop at a pain-free height.",
+     "tip": "SHOULDER ADAPTED: keep the elbows tucked close to the body and lower only as far as stays comfortable; stopping a few centimetres above the chest is fine. Lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -14707,7 +14853,7 @@
      "isAdapted": true
     },
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: keep the upper arms pointing straight up rather than letting them drift back over the head, lower only as far as stays comfortable, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -14732,6 +14878,10 @@
    "injuryAdaptations": {
     "elbow": {
      "tip": "ELBOW ADAPTED: lighter load, neutral grip, and stop before the elbow reaches its end range.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: set the bench more upright so the arms do not hang far behind the body, and lighten the load. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -15018,6 +15168,10 @@
     },
     "ankle": {
      "tip": "ANKLE ADAPTED: raise the heels slightly and reduce the depth.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: rest the dumbbells lightly on the shoulders with the elbows lower, and use lighter dumbbells. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -15307,7 +15461,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: slide the arms out only as far as the shoulder stays comfortable, keep the ribs down, and shorten the range. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "lowerBack": {
@@ -15551,7 +15705,7 @@
    },
    "injuryAdaptations": {
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: keep the feet low and the range shallow; stop before any overhead pinch. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "elbow": {
@@ -15703,7 +15857,7 @@
      "isAdapted": true
     },
     "lowerBack": {
-     "tip": "LOWER BACK ADAPTED: keep the lower back flat against the wall throughout - do not let it arch to gain height.",
+     "tip": "LOWER BACK ADAPTED: keep the lower back flat against the wall throughout, and do not let it arch to gain height.",
      "isAdapted": true
     }
    }
@@ -15875,7 +16029,7 @@
      "isAdapted": true
     },
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: use a higher surface so the upper arms stay lower, and keep the range comfortable. If it hurts, stop and ask a physio.",
      "isAdapted": true
     }
    }
@@ -15931,7 +16085,7 @@
      "isAdapted": true
     },
     "shoulder": {
-     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "tip": "SHOULDER ADAPTED: slide the forearms out only as far as the shoulder stays comfortable, and keep the elbows narrow. If it hurts, stop and ask a physio.",
      "isAdapted": true
     },
     "lowerBack": {
@@ -16394,6 +16548,481 @@
     },
     "lowerBack": {
      "tip": "LOWER BACK ADAPTED: keep the ribs down and the lower back flat; shorten the range rather than arching.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "shoulders-landmine-press-gym",
+   "name": "Landmine Press",
+   "videoURL": "https://www.youtube.com/results?search_query=landmine+press+form",
+   "category": "shoulders",
+   "environment": [
+    "gym"
+   ],
+   "phases": {
+    "2": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "Press at 45°. Straight to E2.",
+     "group": "E1"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "8",
+     "tempo": "2-0-1",
+     "tip": "Press at 45°. Straight to D2.",
+     "group": "D1"
+    },
+    "maintenance": {
+     "sets": "3",
+     "reps": "8",
+     "tempo": "2-0-1",
+     "tip": "Heavy. Controlled arc. Great shoulder-safe pressing movement.",
+     "group": ""
+    }
+   },
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: press only to eye height rather than locking out overhead, keep a neutral grip, and lighten the load.",
+     "isAdapted": true
+    },
+    "elbow": {
+     "tip": "ELBOW ADAPTED: lighter load, neutral grip, and stop before the elbow reaches its end range.",
+     "isAdapted": true
+    },
+    "lowerBack": {
+     "tip": "LOWER BACK ADAPTED: brace the abs and keep the ribs down; shorten the range rather than letting the back arch.",
+     "isAdapted": true
+    },
+    "knee": {
+     "tip": "KNEE ADAPTED: press from a STANDING split stance. Do not kneel. Keep the front knee soft and behind the toes.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "fullbody-reverse-lunge-gym",
+   "name": "Reverse Lunge",
+   "videoURL": "https://www.youtube.com/results?search_query=reverse+lunge+form",
+   "category": "fullbody",
+   "environment": [
+    "gym"
+   ],
+   "phases": {
+    "2": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "Step back. Front heel drive. Straight to E2.",
+     "group": "E1"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "8",
+     "tempo": "3-0-1",
+     "tip": "Step back. Full depth. Straight to D2.",
+     "group": "D1"
+    }
+   },
+   "injuryAdaptations": {
+    "knee": {
+     "tip": "KNEE ADAPTED: shorten the range and keep the front knee behind the toes; reverse lunges are gentler than forward.",
+     "isAdapted": true
+    },
+    "ankle": {
+     "tip": "ANKLE ADAPTED: reduce the depth and keep the front foot flat.",
+     "isAdapted": true
+    },
+    "hip": {
+     "tip": "HIP ADAPTED: keep the step-back short and controlled.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "fullbody-incline-db-press-gym",
+   "name": "Incline Dumbbell Press",
+   "videoURL": "https://www.youtube.com/results?search_query=incline+dumbbell+press+form",
+   "category": "fullbody",
+   "environment": [
+    "gym"
+   ],
+   "phases": {
+    "2": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "30° incline. Straight to F2.",
+     "group": "F1"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "30° incline. Control descent. Elbows 45°. Straight to D3.",
+     "group": "D2"
+    }
+   },
+   "equipment": [
+    "Dumbbells / Free Weights"
+   ],
+   "injuryAdaptations": {
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: reduce incline toward flat, neutral grip, press only to a pain-free height. Lighter load.",
+     "isAdapted": true
+    },
+    "elbow": {
+     "tip": "ELBOW ADAPTED: lighter weight, neutral grip, stop before pain.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "legs-step-up-gym",
+   "name": "Dumbbell Step-Up",
+   "videoURL": "https://www.youtube.com/results?search_query=dumbbell+step-up+form",
+   "category": "legs",
+   "environment": [
+    "gym"
+   ],
+   "phases": {
+    "3": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "Knee-height step. Drive through the front heel, lower under control. 10 per side. Straight to F2.",
+     "group": "F1"
+    }
+   },
+   "equipment": [
+    "Dumbbells / Free Weights"
+   ],
+   "injuryAdaptations": {
+    "knee": {
+     "tip": "KNEE ADAPTED: use a lower step (8-10 inches); the front knee stays at 90 degrees or less.",
+     "isAdapted": true
+    },
+    "ankle": {
+     "tip": "ANKLE ADAPTED: stay controlled on the step-up, no explosive jumping.",
+     "isAdapted": true
+    },
+    "lowerBack": {
+     "tip": "LOWER BACK ADAPTED: light dumbbells only and maintain a neutral spine throughout.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "legs-single-leg-rdl-gym",
+   "name": "Single-Leg Romanian Deadlift",
+   "videoURL": "https://www.youtube.com/results?search_query=single+leg+romanian+deadlift+bodyweight+form",
+   "category": "legs",
+   "environment": [
+    "gym"
+   ],
+   "phases": {
+    "3": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "Straight to F3.",
+     "group": "F2"
+    }
+   },
+   "injuryAdaptations": {
+    "hamstring": {
+     "tip": "HAMSTRING ADAPTED: reduce the range so the stretch is mild, keep a soft knee; stop before any sharp pull.",
+     "isAdapted": true
+    },
+    "lowerBack": {
+     "tip": "LOWER BACK ADAPTED: keep the spine neutral, use the kickstand (back toes down) regression and a short range.",
+     "isAdapted": true
+    },
+    "hip": {
+     "tip": "HIP ADAPTED: use the kickstand version and hold a wall for balance.",
+     "isAdapted": true
+    },
+    "knee": {
+     "tip": "KNEE ADAPTED: keep the knee soft rather than locked and stay out of the deepest position.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "legs-wall-sit-gym",
+   "name": "Wall Sit",
+   "videoURL": "https://www.youtube.com/results?search_query=wall+sit+form",
+   "category": "legs",
+   "environment": [
+    "gym"
+   ],
+   "phases": {
+    "3": {
+     "sets": "4",
+     "reps": "30-45s",
+     "tempo": "—",
+     "tip": "Thighs parallel, weight in the heels. Hold. Rest, then repeat.",
+     "group": "F3"
+    }
+   },
+   "injuryAdaptations": {
+    "knee": {
+     "tip": "KNEE ADAPTED: sit higher, a shallower angle, so the knee stays pain-free.",
+     "isAdapted": true
+    },
+    "hip": {
+     "tip": "HIP ADAPTED: engage the pelvic floor before each rep, keep the range comfortable and do not hold the breath.",
+     "isAdapted": true
+    },
+    "ankle": {
+     "tip": "ANKLE ADAPTED: raise the heels on a book or a folded towel so the ankle does not have to bend as far.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "legs-single-leg-glute-bridge-home",
+   "name": "Single-Leg Glute Bridge",
+   "videoURL": "https://www.youtube.com/results?search_query=single+leg+glute+bridge+form",
+   "category": "legs",
+   "environment": [
+    "home"
+   ],
+   "phases": {
+    "2": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-1-1",
+     "tip": "One foot planted, ribs down. 2s squeeze. 10 per side. Straight to J2.",
+     "group": "J1"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-1-2",
+     "tip": "Slow descent. 1s hold. Straight to H3.",
+     "group": "H2"
+    }
+   },
+   "injuryAdaptations": {
+    "hip": {
+     "tip": "HIP ADAPTED: use both feet (double-leg bridge) and engage the pelvic floor before each rep; no added load across the hips.",
+     "isAdapted": true
+    },
+    "hamstring": {
+     "tip": "HAMSTRING ADAPTED: bring the heel closer to the hips so the glute does the work, not the hamstring; stop before any cramp or pull.",
+     "isAdapted": true
+    },
+    "lowerBack": {
+     "tip": "LOWER BACK ADAPTED: ribs down, do not over-arch at the top, and stop the lift level with the thigh.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "legs-clamshell-home",
+   "name": "Clamshell",
+   "videoURL": "https://www.youtube.com/results?search_query=clamshell+exercise+form",
+   "category": "legs",
+   "environment": [
+    "home"
+   ],
+   "phases": {
+    "2": {
+     "sets": "3",
+     "reps": "20",
+     "tempo": "2-0-2",
+     "tip": "Slow and controlled. Rest, then repeat.",
+     "group": "J2"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "15",
+     "tempo": "2-1-2",
+     "tip": "Feet together, hips stacked. Open the top knee slowly, 1s hold. 15 per side. Rest, then repeat.",
+     "group": "H3"
+    }
+   },
+   "injuryAdaptations": {
+    "hip": {
+     "tip": "HIP ADAPTED: keep the opening small and pain-free; stop if anything pinches at the front of the hip.",
+     "isAdapted": true
+    },
+    "lowerBack": {
+     "tip": "LOWER BACK ADAPTED: keep the pelvis stacked and still, so the trunk does not roll back with the knee.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "legs-bodyweight-hip-thrust-home",
+   "name": "Bodyweight Hip Thrust",
+   "videoURL": "https://www.youtube.com/results?search_query=hip+thrust+form",
+   "category": "legs",
+   "environment": [
+    "home"
+   ],
+   "phases": {
+    "3": {
+     "sets": "4",
+     "reps": "12",
+     "tempo": "2-2-1",
+     "tip": "Shoulders on the sofa edge, ribs down. Full extension, 2s hold. Straight to H2.",
+     "group": "H1"
+    }
+   },
+   "injuryAdaptations": {
+    "hip": {
+     "name": "Floor Glute Bridge (Unloaded)",
+     "tip": "HIP ADAPTED: engage pelvic floor before each rep. Bodyweight only.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "fullbody-single-leg-glute-bridge-home",
+   "name": "Single-Leg Glute Bridge",
+   "videoURL": "https://www.youtube.com/results?search_query=single+leg+glute+bridge+form",
+   "category": "fullbody",
+   "environment": [
+    "home"
+   ],
+   "phases": {
+    "2": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-1-1",
+     "tip": "One foot planted, ribs down. 2s squeeze. 10 per side. Straight to J2.",
+     "group": "J1"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-1-2",
+     "tip": "Slow descent. 1s hold. Straight to G2.",
+     "group": "G1"
+    }
+   },
+   "injuryAdaptations": {
+    "hip": {
+     "tip": "HIP ADAPTED: use both feet (double-leg bridge) and engage the pelvic floor before each rep; no added load across the hips.",
+     "isAdapted": true
+    },
+    "hamstring": {
+     "tip": "HAMSTRING ADAPTED: bring the heel closer to the hips so the glute does the work, not the hamstring; stop before any cramp or pull.",
+     "isAdapted": true
+    },
+    "lowerBack": {
+     "tip": "LOWER BACK ADAPTED: ribs down, do not over-arch at the top, and stop the lift level with the thigh.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "fullbody-incline-push-up-home",
+   "name": "Incline Push-Up",
+   "videoURL": "https://www.youtube.com/results?search_query=incline+push+up+form",
+   "category": "fullbody",
+   "environment": [
+    "home"
+   ],
+   "phases": {
+    "2": {
+     "sets": "4",
+     "reps": "12",
+     "tempo": "2-0-1",
+     "tip": "Hands elevated. Full ROM. Rest, then repeat.",
+     "group": "J2"
+    },
+    "3": {
+     "sets": "4",
+     "reps": "15",
+     "tempo": "2-0-1",
+     "tip": "Hands on the edge, body in one line. Chest to the surface. Straight to G3.",
+     "group": "G2"
+    }
+   },
+   "injuryAdaptations": {
+    "elbow": {
+     "tip": "ELBOW ADAPTED: stop short of the deepest position and set the hands slightly wider, so the elbow is not loaded at full bend.",
+     "isAdapted": true
+    },
+    "lowerBack": {
+     "tip": "LOWER BACK ADAPTED: squeeze the glutes and brace the abs before every rep so the hips cannot sag, and end the set as soon as that straight line breaks rather than pushing on.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: raise the hands onto a table or counter so the shoulder works in a shallower angle, and keep the elbows around 45 degrees to the ribs.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "fullbody-superman-home",
+   "name": "Superman",
+   "videoURL": "https://www.youtube.com/results?search_query=superman+back+extension+form",
+   "category": "fullbody",
+   "environment": [
+    "home"
+   ],
+   "phases": {
+    "3": {
+     "sets": "4",
+     "reps": "10",
+     "tempo": "2-0-1",
+     "tip": "Lift chest and thighs together. Look at the floor. Rest, then repeat.",
+     "group": "G3"
+    }
+   },
+   "injuryAdaptations": {
+    "lowerBack": {
+     "tip": "LOWER BACK ADAPTED: lift the opposite arm and leg only (bird-dog style) with a small range; skip if extension is painful.",
+     "isAdapted": true
+    },
+    "hip": {
+     "tip": "HIP ADAPTED: keep the leg lift small and controlled.",
+     "isAdapted": true
+    },
+    "shoulder": {
+     "tip": "SHOULDER ADAPTED: keep the arms by the sides or bent in a W shape rather than reaching overhead, and lift only a little. If it hurts, stop and ask a physio.",
+     "isAdapted": true
+    }
+   }
+  },
+  {
+   "id": "maintenance-legs-bulgarian",
+   "name": "Bulgarian Split Squat",
+   "videoURL": "https://www.youtube.com/results?search_query=bulgarian+split+squat+form",
+   "category": "maintenance",
+   "environment": [
+    "gym"
+   ],
+   "phases": {
+    "maintenance": {
+     "sets": "4",
+     "reps": "6-8",
+     "tempo": "3-1-1",
+     "tip": "Controlled single-leg strength, 6 to 8 per leg.",
+     "group": ""
+    }
+   },
+   "injuryAdaptations": {
+    "knee": {
+     "tip": "KNEE ADAPTED: reduce the depth so the knee stays pain-free, lower the rear-foot elevation and drive through the whole foot.",
+     "isAdapted": true
+    },
+    "ankle": {
+     "tip": "ANKLE ADAPTED: keep the front foot flat and shorten the range.",
+     "isAdapted": true
+    },
+    "hamstring": {
+     "tip": "HAMSTRING ADAPTED: shorten the range and slow the tempo; stop well before the hamstring pulls.",
+     "isAdapted": true
+    },
+    "hip": {
+     "tip": "HIP ADAPTED: lower the rear-foot elevation and control the range.",
      "isAdapted": true
     }
    }

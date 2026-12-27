@@ -1,9 +1,10 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "exercises": [
     {
       "name": "Seated Battle Rope / Band Slams",
       "emoji": "🪢",
+      "symbol": "water.waves",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,
@@ -12,11 +13,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "Slam the ropes or bands as hard and fast as you can. Drive through your shoulders with your core braced. No momentum from your legs — all upper body. Keep your back tall."
+      "tip": "Slam the ropes or bands as hard and fast as you can. Drive through your shoulders with your core braced. No momentum from your legs, all upper body. Keep your back tall."
     },
     {
       "name": "Air Bike (Arms Only) Sprint",
       "emoji": "🚴",
+      "symbol": "figure.hand.cycling",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,
@@ -25,11 +27,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "Lock your feet still and drive only with your arms — push and pull the handles alternately. Stay seated, keep your chest up, and go as fast as possible. Don't rock your torso."
+      "tip": "Lock your feet still and drive only with your arms. Push and pull the handles alternately. Stay seated, keep your chest up, and go as fast as possible. Don't rock your torso."
     },
     {
       "name": "Seated Dumbbell Press + Curl Circuit",
       "emoji": "💪",
+      "symbol": "dumbbell.fill",
       "env": "lowImpact",
       "impact": false,
       "overhead": true,
@@ -38,11 +41,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "Alternate a shoulder press with a bicep curl each rep — controlled on the way down, explosive on the way up. Use a moderate weight so you can maintain speed for the full interval."
+      "tip": "Alternate a shoulder press with a bicep curl each rep, controlled on the way down, explosive on the way up. Use a moderate weight so you can maintain speed for the full interval."
     },
     {
       "name": "Resistance Band Row Burst",
       "emoji": "🏋️",
+      "symbol": "figure.outdoor.rowing",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,
@@ -51,11 +55,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "Drive your elbows back — not your hands. Squeeze your shoulder blades together at the end of each rep. Fast tempo: snap back explosively, return under control. Keep your chest tall."
+      "tip": "Drive your elbows back, not your hands. Squeeze your shoulder blades together at the end of each rep. Fast tempo: snap back explosively, return under control. Keep your chest tall."
     },
     {
       "name": "Seated Alternating Dumbbell Punches",
       "emoji": "🥊",
+      "symbol": "figure.boxing",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,
@@ -64,11 +69,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "Rotate your torso slightly with each punch — the power comes from your core, not just your arm. Stay seated, keep your back straight, and punch at shoulder height. Maximum speed."
+      "tip": "Rotate your torso slightly with each punch. The power comes from your core, not just your arm. Stay seated, keep your back straight, and punch at shoulder height. Maximum speed."
     },
     {
       "name": "Floor Glute Bridge Pulse",
       "emoji": "🟢",
+      "symbol": "figure.pilates",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,
@@ -77,11 +83,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": false,
-      "tip": "Lie on your back, feet flat, drive your hips up and pulse rapidly at the top. Squeeze your glutes hard on every rep. Don't let your hips drop fully between pulses — keep constant tension."
+      "tip": "Lie on your back, feet flat, drive your hips up and pulse rapidly at the top. Squeeze your glutes hard on every rep. Don't let your hips drop fully between pulses. Keep constant tension."
     },
     {
       "name": "Rowing Machine Sprint",
       "emoji": "🚣",
+      "symbol": "figure.indoor.rowing",
       "env": "gym",
       "impact": false,
       "overhead": false,
@@ -95,6 +102,7 @@
     {
       "name": "Battle Ropes",
       "emoji": "🪢",
+      "symbol": "lasso",
       "env": "gym",
       "impact": false,
       "overhead": false,
@@ -108,6 +116,7 @@
     {
       "name": "Assault Bike Sprint",
       "emoji": "🚴",
+      "symbol": "figure.indoor.cycle",
       "env": "gym",
       "impact": false,
       "overhead": false,
@@ -121,6 +130,7 @@
     {
       "name": "Kettlebell Swing",
       "emoji": "🏋️",
+      "symbol": "figure.strengthtraining.traditional",
       "env": "gym",
       "impact": false,
       "overhead": false,
@@ -129,11 +139,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "This is a HIP HINGE — not a squat. Hinge forward, drive hips forward explosively to swing the bell to shoulder height. Arms stay loose. Squeeze your glutes hard at the top. Control on the way back."
+      "tip": "This is a HIP HINGE, not a squat. Hinge forward, drive hips forward explosively to swing the bell to shoulder height. Arms stay loose. Squeeze your glutes hard at the top. Control on the way back."
     },
     {
       "name": "Box Jump or Step-Up Burst",
       "emoji": "📦",
+      "symbol": "figure.cross.training",
       "env": "gym",
       "impact": true,
       "overhead": false,
@@ -142,11 +153,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": true,
       "shoulderLoad": false,
-      "tip": "Jump: hinge, swing arms, explode up, land softly with bent knees on the box. Step down carefully. If joints are sore today, substitute with fast step-ups — same hip drive, lower impact."
+      "tip": "Jump: hinge, swing arms, explode up, land softly with bent knees on the box. Step down carefully. If joints are sore today, substitute with fast step-ups, same hip drive, lower impact."
     },
     {
       "name": "Treadmill Sprint",
       "emoji": "⚡️",
+      "symbol": "figure.run.treadmill",
       "env": "gym",
       "impact": true,
       "overhead": false,
@@ -155,11 +167,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": false,
-      "tip": "Lean slightly forward, drive your knees high, stay on the balls of your feet. Pump your arms hard — arm speed drives leg speed. Dial in a challenging pace before the interval starts."
+      "tip": "Lean slightly forward, drive your knees high, stay on the balls of your feet. Pump your arms hard. Arm speed drives leg speed. Dial in a challenging pace before the interval starts."
     },
     {
       "name": "Burpee",
       "emoji": "💥",
+      "symbol": "figure.highintensity.intervaltraining",
       "env": "bodyweight",
       "impact": true,
       "overhead": true,
@@ -168,11 +181,12 @@
       "spinalFlexion": true,
       "deepHipFlexion": true,
       "shoulderLoad": true,
-      "tip": "Chest must touch the floor — no half reps. Jump your feet back, lower chest down, push up, jump feet in, then explode up with arms overhead. Maintain your pace; slow it down rather than stopping."
+      "tip": "Chest must touch the floor, no half reps. Jump your feet back, lower chest down, push up, jump feet in, then explode up with arms overhead. Maintain your pace; slow it down rather than stopping."
     },
     {
       "name": "Mountain Climbers",
       "emoji": "🧗",
+      "symbol": "figure.climbing",
       "env": "bodyweight",
       "impact": false,
       "overhead": false,
@@ -181,11 +195,12 @@
       "spinalFlexion": true,
       "deepHipFlexion": true,
       "shoulderLoad": true,
-      "tip": "Keep your hips DOWN and level — they should not bounce up. Drive alternate knees fast toward your chest. Hands directly under your shoulders. The faster you go, the more cardio demand."
+      "tip": "Keep your hips DOWN and level. They should not bounce up. Drive alternate knees fast toward your chest. Hands directly under your shoulders. The faster you go, the more cardio demand."
     },
     {
       "name": "Jumping Jacks",
       "emoji": "⭐️",
+      "symbol": "figure.mixed.cardio",
       "env": "bodyweight",
       "impact": true,
       "overhead": true,
@@ -199,6 +214,7 @@
     {
       "name": "High Knees",
       "emoji": "🦵",
+      "symbol": "figure.run",
       "env": "bodyweight",
       "impact": true,
       "overhead": false,
@@ -207,11 +223,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": true,
       "shoulderLoad": false,
-      "tip": "Drive your knees up to hip height with each step. Stay on the balls of your feet — don't flat-foot. Pump your arms hard opposite to your legs. Keep your core braced and posture tall."
+      "tip": "Drive your knees up to hip height with each step. Stay on the balls of your feet. Don't flat-foot. Pump your arms hard opposite to your legs. Keep your core braced and posture tall."
     },
     {
       "name": "Squat Jump",
       "emoji": "🦘",
+      "symbol": "figure.track.and.field",
       "env": "bodyweight",
       "impact": true,
       "overhead": false,
@@ -220,11 +237,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": true,
       "shoulderLoad": false,
-      "tip": "Descend to a full squat, then explode upward. Land SOFTLY with bent knees to absorb the impact — protect your joints. Keep your chest up throughout. Reset quickly and go again."
+      "tip": "Descend to a full squat, then explode upward. Land SOFTLY with bent knees to absorb the impact, protect your joints. Keep your chest up throughout. Reset quickly and go again."
     },
     {
       "name": "Push-Up to Shoulder Tap",
       "emoji": "🤸",
+      "symbol": "figure.core.training",
       "env": "bodyweight",
       "impact": false,
       "overhead": false,
@@ -233,11 +251,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "Do a push-up, then at the top tap opposite shoulder with each hand. The key: don't let your hips rock side to side during the tap — brace your core hard and keep your feet wider if needed."
+      "tip": "Do a push-up, then at the top tap opposite shoulder with each hand. The key: don't let your hips rock side to side during the tap. Brace your core hard and keep your feet wider if needed."
     },
     {
       "name": "Speed Skaters",
       "emoji": "⛸️",
+      "symbol": "figure.ice.skating",
       "env": "bodyweight",
       "impact": true,
       "overhead": false,
@@ -246,11 +265,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": false,
-      "tip": "Lateral bounds — push off one leg and land on the other, reaching your trailing hand toward the landing foot. Think wide, fast arcs. Build momentum with each rep. Great for lateral power."
+      "tip": "Lateral bounds. Push off one leg and land on the other, reaching your trailing hand toward the landing foot. Think wide, fast arcs. Build momentum with each rep. Great for lateral power."
     },
     {
       "name": "Lateral Shuffle",
       "emoji": "↔️",
+      "symbol": "figure.wrestling",
       "env": "bodyweight",
       "impact": true,
       "overhead": false,
@@ -259,11 +279,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": false,
-      "tip": "Athletic stance: hips low, weight on balls of feet. Shuffle fast side to side — touch the floor or a marker each end. Stay low the whole interval. Don't let your feet cross; push off the outside foot."
+      "tip": "Athletic stance: hips low, weight on balls of feet. Shuffle fast side to side. Touch the floor or a marker each end. Stay low the whole interval. Don't let your feet cross; push off the outside foot."
     },
     {
       "name": "Plank to Push-Up",
       "emoji": "🏋️",
+      "symbol": "figure.rolling",
       "env": "bodyweight",
       "impact": false,
       "overhead": false,
@@ -272,11 +293,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "From forearm plank, press to full plank one hand at a time, then lower back down. Keep your hips level throughout — don't rock side to side. The faster you can do this while staying stable, the better."
+      "tip": "From forearm plank, press to full plank one hand at a time, then lower back down. Keep your hips level throughout. Don't rock side to side. The faster you can do this while staying stable, the better."
     },
     {
       "name": "Fast Bodyweight Squat Pulse",
       "emoji": "🪑",
+      "symbol": "figure.strengthtraining.functional",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,
@@ -285,11 +307,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": false,
-      "tip": "Stay in a shallow quarter-to-half squat and pulse fast — never drop into a deep squat. Weight in your heels, chest tall, arms relaxed in front. Low-impact, joint-friendly leg burn for the whole interval."
+      "tip": "Stay in a shallow quarter-to-half squat and pulse fast. Never drop into a deep squat. Weight in your heels, chest tall, arms relaxed in front. Low-impact, joint-friendly leg burn for the whole interval."
     },
     {
       "name": "Standing March in Place",
       "emoji": "🚶",
+      "symbol": "figure.walk",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,
@@ -298,24 +321,12 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": false,
-      "tip": "March fast on the spot, driving each knee to a comfortable height — no jumping, one foot always down. Pump your arms opposite your legs. Keep it brisk and controlled for a safe, low-impact cardio hit."
+      "tip": "March fast on the spot, driving each knee to a comfortable height, no jumping, one foot always down. Pump your arms opposite your legs. Keep it brisk and controlled for a safe, low-impact cardio hit."
     },
     {
       "name": "Standing Band Pull-Apart Burst",
       "emoji": "🎗️",
-      "env": "lowImpact",
-      "impact": false,
-      "overhead": false,
-      "hinge": false,
-      "gripLoad": false,
-      "spinalFlexion": false,
-      "deepHipFlexion": false,
-      "shoulderLoad": false,
-      "tip": "Hold a light band at chest height, arms straight, and pull it apart fast to chest width — squeeze the shoulder blades, then return under control. Gentle on the joints and great for shoulder-blade health."
-    },
-    {
-      "name": "Standing Boxing Combos (No Weight)",
-      "emoji": "🥊",
+      "symbol": "figure",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,
@@ -324,11 +335,26 @@
       "spinalFlexion": false,
       "deepHipFlexion": false,
       "shoulderLoad": true,
-      "tip": "Light on your feet, no weights — throw fast jab-cross-hook combinations at shoulder height. Rotate through your core on each punch and keep your guard up. Pure upper-body cardio with no impact on the legs."
+      "tip": "Hold a light band at chest height, arms straight, and pull it apart fast to chest width. Squeeze the shoulder blades, then return under control. Gentle on the joints and great for shoulder-blade health."
+    },
+    {
+      "name": "Standing Boxing Combos (No Weight)",
+      "emoji": "🥊",
+      "symbol": "figure.martial.arts",
+      "env": "lowImpact",
+      "impact": false,
+      "overhead": false,
+      "hinge": false,
+      "gripLoad": false,
+      "spinalFlexion": false,
+      "deepHipFlexion": false,
+      "shoulderLoad": true,
+      "tip": "Light on your feet, no weights, throw fast jab-cross-hook combinations at shoulder height. Rotate through your core on each punch and keep your guard up. Pure upper-body cardio with no impact on the legs."
     },
     {
       "name": "Standing Band Hip Abduction Pulse",
       "emoji": "🦿",
+      "symbol": "figure.barre",
       "env": "lowImpact",
       "impact": false,
       "overhead": false,

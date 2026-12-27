@@ -1,10 +1,10 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "injuryGuidance": {
     "Knee": "Knee: partial ROM only, no deep flexion, no plyometrics",
     "Shoulder": "Shoulder: reduce overhead pressing volume, prioritise rotator cuff pre-hab",
     "Rotator Cuff": "Rotator Cuff: no behind-neck movements, face pulls mandatory, lighter overhead",
-    "Lower Back": "Lower Back: no barbell squats/deadlifts — prefer cable pull-throughs",
+    "Lower Back": "Lower Back: avoid barbell squats and deadlifts, use cable pull-throughs instead",
     "Hip / Pelvic Floor": "Hip: avoid heavy loaded hip flexion, keep the hip hinge shallow and light",
     "Elbow": "Elbow: neutral grip prioritised, reduced bicep/tricep isolation volume",
     "Hamstring": "Hamstring: no sprints, prefer leg curls over RDLs, eccentric loading only",
@@ -13,8 +13,8 @@
   "lowCarbSubs": {
     "Konjac / Shirataki": {
       "emoji": "🍜",
-      "description": "Zero carb. Rice, noodles & pasta replaced with shirataki. Rinse well, dry-fry 2–3 min.",
-      "aiInstruction": "Substitute any rice with konjac/shirataki rice, any noodles or pasta with shirataki noodles. Include prep note: rinse thoroughly, dry-fry 2–3 min to remove odour, add to sauce last. Show macros for konjac version (near-zero carb)."
+      "description": "Zero carb. Rice, noodles & pasta replaced with shirataki. Rinse well, dry-fry 2 to 3 min.",
+      "aiInstruction": "Substitute any rice with konjac/shirataki rice, any noodles or pasta with shirataki noodles. Include prep note: rinse thoroughly, dry-fry 2 to 3 min to remove odour, add to sauce last. Show macros for konjac version (near-zero carb)."
     },
     "Cauliflower Swaps": {
       "emoji": "🥦",
@@ -24,7 +24,7 @@
     "High-Protein Pasta": {
       "emoji": "💪",
       "description": "Lower carb, higher protein. Chickpea, edamame or lentil pasta. Works with most sauces.",
-      "aiInstruction": "Substitute pasta and noodles with chickpea, edamame or lentil pasta. Show protein and carb macros for the high-protein version — significantly higher protein, lower carb than regular pasta."
+      "aiInstruction": "Substitute pasta and noodles with chickpea, edamame or lentil pasta. Show protein and carb macros for the high-protein version, with significantly higher protein, lower carb than regular pasta."
     },
     "Keto Alternatives": {
       "emoji": "🥑",
